@@ -72,7 +72,7 @@
       ctx.beginPath(); ctx.moveTo(pts[a][0], pts[a][1]); ctx.lineTo(pts[b][0], pts[b][1]); ctx.stroke();
     });
     pts.forEach(([x, y, z]) => {
-      ctx.fillStyle = z < 0 ? '#ff5a3c' : 'rgba(255,255,255,.7)';
+      ctx.fillStyle = z < 0 ? '#ff7a4d' : 'rgba(255,255,255,.7)';
       ctx.beginPath(); ctx.arc(x, y, z < 0 ? 5 : 3.5, 0, Math.PI * 2); ctx.fill();
     });
     requestAnimationFrame(draw);

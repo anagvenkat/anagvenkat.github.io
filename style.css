@@ -1,8 +1,8 @@
 /* ---------- Theme ---------- */
 :root{
   color-scheme:light dark;
-  --cobalt:#2340ff;          /* main colour: hero and contact */
-  --coral:#ff5a3c;           /* accent */
+  --green:#1f5c3d;           /* main colour: forest green, hero and contact */
+  --coral:#ff7a4d;           /* accent */
   --bg:light-dark(#ffffff,#0f1115);
   --band:light-dark(#f2f3f7,#171a21);
   --card:light-dark(#ffffff,#1c2029);
@@ -42,7 +42,7 @@ p{max-width:68ch}
 @media(max-width:760px){.nav nav a span{display:none}.nav nav a{padding:10px}}
 
 /* ---------- Hero ---------- */
-.hero{background:var(--cobalt);color:#fff;min-height:calc(100svh - 69px);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero{background:var(--green);color:#fff;min-height:calc(100svh - 69px);display:flex;align-items:center;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 45%,rgba(255,255,255,.16),transparent 55%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;width:100%;position:relative;z-index:1}
 .hi{font-size:20px;margin:0 0 8px;opacity:.85}
@@ -54,7 +54,7 @@ p{max-width:68ch}
 
 .social{display:flex;gap:10px;margin-top:32px}
 .social a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);transition:background .2s,color .2s}
-.social a:hover{background:#fff;color:var(--cobalt)}
+.social a:hover{background:#fff;color:var(--green)}
 .model{margin:0;text-align:center}
 #model{width:100%;aspect-ratio:1;max-height:70svh;cursor:grab;touch-action:none;display:block}
 #model:active{cursor:grabbing}
@@ -74,14 +74,14 @@ p{max-width:68ch}
 /* ---------- Projects ---------- */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,30,90,.15)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,50,30,.18)}
 .thumb{aspect-ratio:5/3;display:grid;place-items:center;color:#fff}
 .thumb svg{width:70%;height:auto;stroke-width:4}
-.t1{background:var(--cobalt)}.t2{background:#0f1115}.t3{background:var(--coral)}.t4{background:#5a6bff}
+.t1{background:var(--green)}.t2{background:#0f1115}.t3{background:var(--coral)}.t4{background:#3e8a5f}
 .body{padding:22px;display:flex;flex-direction:column;flex:1}
 .body p{margin:0 0 14px;color:var(--muted)}
-.tags{font-size:13px;font-weight:600;color:var(--cobalt)!important}
-:root:not([data-theme=light]) .tags{color:light-dark(var(--cobalt),#8b9bff)!important}
+.tags{font-size:13px;font-weight:600;color:var(--green)!important}
+:root:not([data-theme=light]) .tags{color:light-dark(var(--green),#7fcf9f)!important}
 .more{margin-top:auto;font-weight:600;text-decoration:none;color:var(--coral)}
 .more:hover{text-decoration:underline}
 
@@ -95,7 +95,7 @@ p{max-width:68ch}
 @media(max-width:640px){.timeline li{grid-template-columns:minmax(0,1fr);gap:4px}}
 
 /* ---------- Contact ---------- */
-.contact{background:var(--cobalt);color:#fff}
+.contact{background:var(--green);color:#fff}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
 .links a{display:flex;align-items:center;gap:10px;padding:12px 18px;border:1.5px solid rgba(255,255,255,.45);border-radius:14px;text-decoration:none;font-weight:500;min-height:48px}
 .links a:hover{background:rgba(255,255,255,.12)}
