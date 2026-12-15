@@ -108,10 +108,9 @@
         <div class="thumb t1"><svg viewBox="0 0 200 120"><path d="M100 15l45 15v30c0 25-20 40-45 48-25-8-45-23-45-48V30z"/><circle cx="100" cy="58" r="14"/><path d="M110 68l14 14"/></svg></div>
         <div class="body">
           <h3>ReconAI</h3>
-          <p class="sub">AI-powered penetration testing assistant</p>
-          <p class="tags">Python | FastAPI | React | TypeScript | PostgreSQL | Docker</p>
-          <ul><li>Built the background scan worker and authenticated REST endpoints, saving findings and scan history to PostgreSQL.</li><li>Connected Nmap scans to an LLM that matches results to known CVEs and suggests fixes, streaming progress live.</li><li>Designed a plug-in format so new checks (subdomains, SPF/DKIM/DMARC, SSH, SMB) drop in cleanly. Built with a team of three.</li></ul>
-          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
+          <p class="sub">AI-powered penetration testing assistant · Front-end developer</p>
+          <p class="tags">React | TypeScript | FastAPI | PostgreSQL | Docker Compose | LLM APIs</p>
+          <ul><li>Front-end developer on a team of three, building the React and TypeScript interface for running scans and reviewing findings and scan history.</li><li>The platform connects Nmap scans to an LLM that matches results to known CVEs and suggests fixes, streaming progress to the browser live.</li><li>New checks (subdomains, SPF/DKIM/DMARC, SSH, SMB) plug in as modules that all return the same JSON shape.</li><li>Comfortable across the stack, including the FastAPI backend and the Docker Compose setup.</li></ul>
         </div>
       </article>
       <article class="card reveal">
@@ -130,7 +129,6 @@
           <p class="sub">Healthcare insurance verification</p>
           <p class="tags">Python | FastAPI | PostgreSQL | Streamlit | Testing</p>
           <ul><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks backed by tests.</li><li>Built the Streamlit case-status screen and documented how the app behaves and what the tests showed.</li><li>Covered malformed and invalid inputs with dedicated tests.</li></ul>
-          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
         </div>
       </article>
       <article class="card reveal">
@@ -140,17 +138,15 @@
           <p class="sub">Web app for booking tutors</p>
           <p class="tags">JavaScript | Node.js | Express | MySQL | REST APIs</p>
           <ul><li>Co-built a web app where students and tutors sign up, search by subject, book sessions and rate tutors.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built role-based dashboards and redesigned scheduling cards (demo scored 9/10).</li></ul>
-          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
         </div>
       </article>
       <article class="card reveal">
         <div class="thumb t3"><svg viewBox="0 0 200 120"><path d="M55 60l45-35 45 35v45H55z"/><rect x="88" y="75" width="24" height="30"/><path d="M150 30a20 20 0 0 1 20 20M150 18a32 32 0 0 1 32 32"/></svg></div>
         <div class="body">
           <h3>Smart-Home IoT Intrusion Detection System</h3>
-          <p class="sub">Live network traffic monitor</p>
-          <p class="tags">Python | Scapy | Network monitoring</p>
-          <ul><li>Wrote a Python/Scapy monitor that watches live traffic in sliding windows and flags port scans, SYN floods and spikes.</li><li>Made thresholds configurable, sent alerts to the console and CSV, and documented the threat model and results.</li></ul>
-          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
+          <p class="sub">Live network traffic monitor for smart-home networks</p>
+          <p class="tags">Python | Scapy | pytest | GitHub Actions</p>
+          <ul><li>Captures live IPv4 traffic with Scapy and analyzes it in rolling 10-second windows with rule-based detection.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Prints alerts in real time and logs them to CSV with source, destination, severity and description.</li><li>Covered by a pytest suite that runs automatically on every push through GitHub Actions.</li></ul>
         </div>
       </article>
     </div>
