@@ -46,7 +46,7 @@ p{max-width:68ch}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 45%,rgba(255,255,255,.16),transparent 55%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;width:100%;position:relative;z-index:1}
 .hi{font-size:20px;margin:0 0 8px;opacity:.85}
-.hero h1{font-size:clamp(72px,14vw,168px);letter-spacing:-.03em;line-height:.9}
+.hero h1{font-size:clamp(56px,10vw,128px);letter-spacing:-.03em;line-height:.9}
 .tagline{font-size:clamp(18px,2.2vw,22px);margin:20px 0 32px;max-width:30ch}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;
   padding:14px 24px;border-radius:999px;min-height:48px;transition:transform .2s,box-shadow .2s}
