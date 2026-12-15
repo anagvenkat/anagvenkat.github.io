@@ -164,3 +164,46 @@
   build();
   if (!reduce) requestAnimationFrame(loop);
 }
+
+// ---------- Projects explorer: a file list on the left, one project open on the right ----------
+{
+  document.documentElement.classList.add('js');
+  const cards = [...document.querySelectorAll('.panel .card')];
+  const tabs = document.querySelector('.tabs');
+  const panel = document.querySelector('.panel');
+  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  tabs.innerHTML = cards.map((c, i) => `
+    <button class="tab" role="tab" id="tab-${i}" aria-controls="proj-${i}" aria-selected="false" tabindex="-1">
+      <span class="ic">&gt;</span><span class="nm">${esc(c.dataset.slug)}</span><span class="kd">${esc(c.dataset.kind)}</span>
+    </button>`).join('');
+  tabs.insertAdjacentHTML('afterend', `<p class="count" id="count"></p>`);
+
+  cards.forEach((c, i) => {
+    c.id = 'proj-' + i;
+    c.setAttribute('role', 'tabpanel');
+    c.setAttribute('aria-labelledby', 'tab-' + i);
+    c.insertAdjacentHTML('afterbegin', `<div class="winbar"><i></i><i></i><i></i><span>~/projects/${esc(c.dataset.slug)}README.md</span></div>`);
+  });
+  panel.insertAdjacentHTML('beforeend', `<div class="pager"><button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button></div>`);
+
+  const btns = [...tabs.querySelectorAll('.tab')];
+  let cur = 0;
+  function show(i, focus) {
+    cur = (i + cards.length) % cards.length;
+    cards.forEach((c, j) => { c.hidden = j !== cur; c.classList.toggle('show', j === cur); });
+    btns.forEach((b, j) => { b.setAttribute('aria-selected', j === cur); b.tabIndex = j === cur ? 0 : -1; });
+    document.getElementById('count').textContent = `${cur + 1} of ${cards.length} projects`;
+    if (focus) btns[cur].focus();
+    if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({ left: btns[cur].offsetLeft - tabs.offsetLeft - 8 });
+  }
+  btns.forEach((b, i) => b.addEventListener('click', () => show(i)));
+  tabs.addEventListener('keydown', e => {
+    const k = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+    if (k) { e.preventDefault(); show(cur + k, true); }
+  });
+  const jump = d => { show(cur + d); if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView({ block: 'start' }); };
+  document.getElementById('prev').addEventListener('click', () => jump(-1));
+  document.getElementById('next').addEventListener('click', () => jump(1));
+  show(0);
+}
