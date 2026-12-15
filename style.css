@@ -146,3 +146,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
   .dot{animation:none}
   .art,.art svg,.art::before,.btn{transition:none}
 }
+
+/* ---------- Curved section dividers ---------- */
+section:not(.hero)::before{content:"";position:absolute;left:0;right:0;top:calc(1px - clamp(36px,5vw,72px));height:clamp(36px,5vw,72px);background:inherit;pointer-events:none;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V46C240 6 480 0 720 26s520 56 720 6v48z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V46C240 6 480 0 720 26s520 56 720 6v48z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+section:nth-of-type(even):not(.hero)::before{transform:scaleX(-1)}
