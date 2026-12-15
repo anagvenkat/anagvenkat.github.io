@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800;125,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 
@@ -92,6 +92,7 @@
         <h3>ReconAI</h3>
         <p class="sub">AI-powered penetration testing assistant</p>
         <p class="desc">ReconAI helps security testers find weak spots in a network. It runs network scans, then uses an LLM (large language model) to turn the raw results into a report anyone can read: each finding gets a plain description, a risk level, recommended fixes and the attack chains an attacker could use.</p>
+        <ul class="points"><li>Built the React and TypeScript front end on a team of three: running scans, watching progress stream in live, and reviewing findings and scan history.</li><li>Nmap results go to an LLM that writes up each finding with a description, risk level, fixes and possible attack chains.</li><li>Checks like subdomain discovery, SPF/DKIM/DMARC, SSH and SMB plug in as modules that all return the same JSON shape.</li><li>Comfortable across the rest of the stack too, including the FastAPI backend, PostgreSQL storage and Docker Compose setup.</li></ul>
         <ul class="tags"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li><li>LLM APIs</li></ul>
       </div>
     </article>
@@ -103,6 +104,7 @@
         <h3>Automated Wireshark Capture</h3>
         <p class="sub">Network logging for medical device troubleshooting</p>
         <p class="desc">A tool that records network traffic automatically. As soon as the computer starts, it begins capturing traffic on three network connections and saves the results into organized Excel files, so engineers have logs ready when troubleshooting medical devices.</p>
+        <ul class="points"><li>Starts Wireshark captures on three network interfaces automatically every time the Ubuntu machine boots.</li><li>Saves each interface's logs to Excel files in their own folders, so nobody has to start or sort captures by hand.</li><li>Used to track down connectivity and data-flow problems with networked medical devices during my MGH co-op.</li></ul>
         <ul class="tags"><li>Wireshark</li><li>Linux/Ubuntu</li><li>Scripting</li><li>Networking</li></ul>
       </div>
     </article>
@@ -114,6 +116,7 @@
         <h3>NeighborHealth Prior Authorization Tool</h3>
         <p class="sub">Healthcare insurance verification</p>
         <p class="desc">A tool that checks whether a patient's treatment is likely to be approved by their insurance before it happens (prior authorization). It checks each case against insurance rules and shows where every case stands.</p>
+        <ul class="points"><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks.</li><li>Built the Streamlit case-status screen that shows where each case stands.</li><li>Wrote dedicated tests for malformed and invalid inputs, and helped move data cleanly between the app and PostgreSQL.</li></ul>
         <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Streamlit</li><li>Testing</li></ul>
       </div>
     </article>
@@ -125,6 +128,7 @@
         <h3>Peer Tutoring Platform</h3>
         <p class="sub">Web app for booking tutors</p>
         <p class="desc">A website that connects students with peer tutors. Students search for tutors by subject, book sessions and rate their tutors, and both students and tutors get their own dashboard.</p>
+        <ul class="points"><li>Co-built the app with one teammate: sign-up, subject search, session booking and tutor ratings.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built separate dashboards for students and tutors, fixed login errors, moved settings to environment variables and redesigned the scheduling cards.</li></ul>
         <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>REST APIs</li></ul>
       </div>
     </article>
@@ -136,6 +140,7 @@
         <h3>Smart-Home IoT Intrusion Detection System</h3>
         <p class="sub">Live network traffic monitor for smart-home networks</p>
         <p class="desc">A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
+        <ul class="points"><li>Captures live IPv4 traffic with Scapy and checks it in rolling 10-second windows.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Logs every alert to CSV with time, source, destination, severity and description.</li><li>Backed by a pytest suite that runs on every push through GitHub Actions.</li></ul>
         <ul class="tags"><li>Python</li><li>Scapy</li><li>pytest</li><li>GitHub Actions</li></ul>
       </div>
     </article>
