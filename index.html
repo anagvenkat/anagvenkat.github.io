@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anag | Portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for Anag, built with plain HTML, CSS and JavaScript. It has a forest green hero with a drag-to-rotate wireframe model, then about, projects, experience and contact sections. It works like a developer or engineering student portfolio, resume site or personal homepage.">
+<meta name="claude:search" content="A one-page personal portfolio website for Anag, a software engineer and computer science graduate, built with plain HTML, CSS and JavaScript. It has a forest green hero with a drag-to-rotate wireframe model, then about, projects, experience and contact sections. It works like a developer portfolio, resume site or personal homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -31,7 +31,7 @@
     <div class="hero-text">
       <p class="hi">Hi, I'm</p>
       <h1>Anag</h1>
-      <p class="tagline">Engineering student who likes building things that move, blink and compute.</p>
+      <p class="tagline">Software engineer and 2026 Computer Science graduate building practical software for healthcare, security and the cloud.</p>
       <a class="btn" href="#about">Let's chat <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <div class="social">
         <a href="mailto:anagvenkat33@gmail.com" title="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
@@ -51,19 +51,19 @@
   <div class="wrap about-grid">
     <div>
       <h2>About me</h2>
-      <p class="lead">I'm a student who learns best by building. I enjoy the point where hardware meets software: writing firmware, wiring up sensors, and turning a rough idea into something that works on the bench.</p>
-      <p>Outside class you'll find me tinkering with side projects, joining hackathons, and reading about how everyday machines work.</p>
-      <p class="sample">Sample text. Replace it with your own bio.</p>
+      <p class="lead">I'm a software engineer and 2026 Computer Science graduate from Wentworth Institute of Technology, with experience in software development, healthcare technology, enterprise IT and networking.</p>
+      <p>I enjoy building practical software and solving real-world problems, from AI-assisted security tools to systems that keep clinical technology running.</p>
+      <p>I'm currently looking for full-time roles in software engineering, backend development, healthcare technology, cloud and platform engineering, and DevOps.</p>
     </div>
     <aside class="facts">
       <div class="fact">
         <h3>Education</h3>
-        <p><strong>B.S. in Your Major</strong><br>Your University · Class of 20XX</p>
+        <p><strong>B.S. in Computer Science</strong><br>Wentworth Institute of Technology<br>Sep 2022 – Aug 2026</p>
       </div>
       <div class="fact">
-        <h3>Toolbox</h3>
+        <h3>Skills</h3>
         <ul class="chips">
-          <li>C / C++</li><li>Python</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>Verilog</li><li>Git</li><li>Arduino</li><li>CAD</li>
+          <li>Python</li><li>Java</li><li>C/C++</li><li>SQL</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li><li>Linux</li><li>Git/GitHub</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Node.js</li>
         </ul>
       </div>
     </aside>
@@ -74,46 +74,25 @@
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="sample">Sample projects. Swap in your own titles, tags, pictures and links.</p>
     <div class="cards">
 
       <article class="card reveal">
-        <div class="thumb t1"><svg viewBox="0 0 200 120"><circle cx="60" cy="80" r="18"/><circle cx="140" cy="80" r="18"/><rect x="40" y="40" width="120" height="30" rx="6"/><path d="M100 40V20M90 20h20"/></svg></div>
+        <div class="thumb t1"><svg viewBox="0 0 200 120"><path d="M100 15l45 15v30c0 25-20 40-45 48-25-8-45-23-45-48V30z"/><circle cx="100" cy="58" r="14"/><path d="M110 68l14 14"/></svg></div>
         <div class="body">
-          <h3>Autonomous rover</h3>
-          <p class="tags">Robotics | Sensors | Path planning</p>
-          <p>A small wheeled robot that maps a room with distance sensors and plans a route around obstacles.</p>
-          <a class="more" href="https://github.com/anagvenkat">View code →</a>
+          <h3>ReconAI</h3>
+          <p class="tags">AI | Cybersecurity</p>
+          <p>An AI-assisted cybersecurity platform.</p>
+          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="thumb t2"><svg viewBox="0 0 200 120"><path d="M20 90h30V30h30v60h30V30h30v60h40"/></svg></div>
+        <div class="thumb t3"><svg viewBox="0 0 200 120"><path d="M55 60l45-35 45 35v45H55z"/><rect x="88" y="75" width="24" height="30"/><path d="M150 30a20 20 0 0 1 20 20M150 18a32 32 0 0 1 32 32"/></svg></div>
         <div class="body">
-          <h3>FPGA clock divider</h3>
-          <p class="tags">Verilog | Digital logic | FPGA</p>
-          <p>A configurable frequency divider written in Verilog and tested on a development board.</p>
-          <a class="more" href="https://github.com/anagvenkat">View code →</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="thumb t3"><svg viewBox="0 0 200 120" class="dots"></svg></div>
-        <div class="body">
-          <h3>LED matrix display</h3>
-          <p class="tags">Embedded C | Hardware | Animation</p>
-          <p>A scrolling text and animation display driven by a microcontroller and a grid of LEDs.</p>
-          <a class="more" href="https://github.com/anagvenkat">View code →</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="thumb t4"><svg viewBox="0 0 200 120"><rect x="30" y="25" width="140" height="70" rx="6"/><path d="M60 75l20-20 15 15 25-30 20 35"/></svg></div>
-        <div class="body">
-          <h3>2D game engine</h3>
-          <p class="tags">C++ | Graphics | Game loop</p>
-          <p>A tiny engine with sprites, collisions and an entity system, plus a demo game built on top.</p>
-          <a class="more" href="https://github.com/anagvenkat">View code →</a>
+          <h3>Smart-Home IoT Intrusion Detection System</h3>
+          <p class="tags">Python | IoT | Network security</p>
+          <p>An intrusion detection system for smart-home IoT devices, built with Python.</p>
+          <a class="more" href="https://github.com/anagvenkat">View on GitHub →</a>
         </div>
       </article>
 
@@ -125,30 +104,19 @@
 <section id="experience" class="band">
   <div class="wrap">
     <h2>Experience</h2>
-    <p class="sample">Sample roles. Replace with your own.</p>
     <ol class="timeline">
       <li class="reveal">
-        <span class="when">Summer 20XX</span>
         <div>
-          <h3>Engineering Intern</h3>
-          <p class="org">Company name · City</p>
-          <p>Describe what you built, what tools you used and what changed because of your work.</p>
+          <h3>Massachusetts General Hospital</h3>
+          <p class="org">Healthcare technology</p>
+          <p>Supported clinical systems and medical device integrations.</p>
         </div>
       </li>
       <li class="reveal">
-        <span class="when">20XX – Present</span>
         <div>
-          <h3>Undergraduate Researcher</h3>
-          <p class="org">Lab name · Your University</p>
-          <p>Describe your research topic and your part in it.</p>
-        </div>
-      </li>
-      <li class="reveal">
-        <span class="when">20XX – 20XX</span>
-        <div>
-          <h3>Teaching Assistant</h3>
-          <p class="org">Course name · Your University</p>
-          <p>Describe the course and how you helped students.</p>
+          <h3>Harvard University IT</h3>
+          <p class="org">Enterprise IT</p>
+          <p>Supported enterprise technology and contributed to a WiFi API upgrade.</p>
         </div>
       </li>
     </ol>
@@ -158,8 +126,8 @@
 <!-- ============ CONTACT ============ -->
 <section id="contact" class="contact">
   <div class="wrap">
-    <h2>Let's build something</h2>
-    <p class="lead">I'm open to internships, research and project collaborations. The fastest way to reach me is email.</p>
+    <h2>Let's work together</h2>
+    <p class="lead">I'm looking for full-time roles in software engineering, backend, healthcare technology, cloud and DevOps. The fastest way to reach me is email.</p>
     <div class="links">
       <a href="mailto:anagvenkat33@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>anagvenkat33@gmail.com</a>
       <a href="https://www.linkedin.com/in/anagkishan-venkat/"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
@@ -173,6 +141,6 @@
   <div class="wrap">© <span id="year"></span> Anag · Built with HTML, CSS and JavaScript</div>
 </footer>
 
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>
