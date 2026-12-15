@@ -6,14 +6,15 @@
 <title>Anag Venkat | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
+<div id="progress"></div>
 
 <!-- ============ NAV ============ -->
 <header class="nav">
-  <a class="logo" href="#home">anag venkat<span>.</span></a>
+  <a class="logo" href="#home"><span class="mono">~/</span>anag venkat<span class="cur">_</span></a>
   <nav>
     <a href="#home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
     <a href="#about" title="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span></a>
@@ -27,22 +28,40 @@
 <main>
 <!-- ============ HERO ============ -->
 <section id="home" class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hi">Hi, I'm</p>
+      <p class="prompt mono"><span class="ok">anag@portfolio</span>:<span class="path">~</span>$ <span id="who" data-text="whoami">whoami</span><span class="cur">_</span></p>
       <h1>Anag Venkat</h1>
+      <p class="role">I build <span id="role">backend services</span></p>
       <p class="tagline">Software engineer and 2026 Computer Science graduate building practical software for healthcare, security and the cloud.</p>
-      <a class="btn" href="#about">Let's chat <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="actions">
+        <a class="btn" href="#contact">Let's chat <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#projects">See my projects</a>
+      </div>
       <div class="social">
         <a href="mailto:anagvenkat33@gmail.com" title="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
         <a href="https://www.linkedin.com/in/anagkishan-venkat/" title="LinkedIn"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
         <a href="https://github.com/anagvenkat" title="GitHub"><svg viewBox="0 0 24 24" class="fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
       </div>
     </div>
-    <figure class="model">
-      <canvas id="model" aria-label="Rotating wireframe model"></canvas>
-      <figcaption>Click and drag to spin the model</figcaption>
-    </figure>
+    <div class="term" role="img" aria-label="A terminal showing a playful port scan that lists Anag's skills">
+      <div class="term-bar"><i></i><i></i><i></i><span>scan · anag@portfolio</span></div>
+      <pre class="term-body mono" id="term"><span class="line"><span class="ok">$</span> nmap -sV anag-venkat</span>
+<span class="line dim">Starting scan of 1 engineer...</span>
+<span class="line dim">PORT      STATE  SERVICE</span>
+<span class="line">22/tcp    <b>open</b>   linux · bash · docker</span>
+<span class="line">80/tcp    <b>open</b>   react · typescript · node.js</span>
+<span class="line">443/tcp   <b>open</b>   python · fastapi · postgresql</span>
+<span class="line">3389/tcp  <b>open</b>   servicenow · sccm · jamf</span>
+<span class="line">8080/tcp  <b>open</b>   wireshark · nmap · scapy</span>
+<span class="line ok">Status: available for full-time roles</span></pre>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div><strong>2026</strong><span>CS graduate, Wentworth</span></div>
+    <div><strong>2</strong><span>co-ops in hospital and university IT</span></div>
+    <div><strong>5</strong><span>projects in security, health and web</span></div>
   </div>
 </section>
 
@@ -50,7 +69,7 @@
 <section id="about">
   <div class="wrap about-grid">
     <div>
-      <h2>About me</h2>
+      <h2><span class="mono slash">./</span>About me</h2>
       <p class="lead">I'm a software engineer and 2026 Computer Science graduate from Wentworth Institute of Technology. I've worked on both sides of healthcare tech: keeping clinical systems and medical devices running at Massachusetts General Hospital, and supporting faculty and staff at Harvard University IT.</p>
       <p>I'm most comfortable writing Python backend code with FastAPI and PostgreSQL, troubleshooting networks, and automating manual work. I enjoy building practical software that solves real-world problems.</p>
       <p>I'm currently looking for full-time roles across computer science, including software engineering, backend development, IT, cybersecurity, analyst roles, healthcare technology, cloud and platform engineering, and DevOps.</p>
@@ -68,7 +87,7 @@
 <!-- ============ SKILLS ============ -->
 <section id="skills" class="band">
   <div class="wrap">
-    <h2>Skills</h2>
+    <h2><span class="mono slash">./</span>Skills</h2>
     <div class="skills">
       <div class="fact">
         <h3>Languages</h3>
@@ -101,9 +120,9 @@
 <!-- ============ PROJECTS ============ -->
 <section id="projects">
   <div class="wrap">
-    <h2>Projects</h2>
+    <h2><span class="mono slash">./</span>Projects</h2>
     <div class="cards">
-      <article class="card reveal">
+      <article class="card reveal featured">
         <div class="thumb t1"><svg viewBox="0 0 200 120"><path d="M100 15l45 15v30c0 25-20 40-45 48-25-8-45-23-45-48V30z"/><circle cx="100" cy="58" r="14"/><path d="M110 68l14 14"/></svg></div>
         <div class="body">
           <h3>ReconAI</h3>
@@ -160,8 +179,8 @@
 <!-- ============ EXPERIENCE ============ -->
 <section id="experience" class="band">
   <div class="wrap">
-    <h2>Experience</h2>
-    <ol class="timeline">
+    <h2><span class="mono slash">./</span>Experience</h2>
+    <ol class="timeline" id="tl">
       <li class="reveal">
         <span class="when">Aug 2025 – Dec 2025</span>
         <div>
@@ -189,6 +208,7 @@
   <div class="wrap">
     <h2>Let's work together</h2>
     <p class="lead">I'm looking for full-time roles in software engineering, IT, cybersecurity, analysis, cloud and DevOps. The fastest way to reach me is email.</p>
+    <div class="mailbox mono"><span><span class="ok">$</span> mail <b>anagvenkat33@gmail.com</b></span><button type="button" id="copy">Copy email</button></div>
     <div class="links">
       <a href="mailto:anagvenkat33@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>anagvenkat33@gmail.com</a>
       <a href="https://www.linkedin.com/in/anagkishan-venkat/"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
@@ -202,6 +222,6 @@
   <div class="wrap">© <span id="year"></span> Anag Venkat · Built with HTML, CSS and JavaScript</div>
 </footer>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=10"></script>
 </body>
 </html>
