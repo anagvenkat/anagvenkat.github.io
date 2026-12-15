@@ -97,6 +97,9 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .info h3{font-size:clamp(30px,3.6vw,46px)}
 .sub{color:var(--muted);font-weight:500;margin:10px 0 18px}
 .desc{font-size:18px;margin:0 0 20px}
+.points{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px;color:var(--muted);font-size:16px}
+.points li::before{content:"";position:absolute;left:0;top:.7em;width:14px;height:2px;background:var(--coral)}
 .tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--sage);color:var(--forest)}
 @media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .art{order:0}.art{aspect-ratio:16/10}}
