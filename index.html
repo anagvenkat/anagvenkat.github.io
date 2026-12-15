@@ -98,7 +98,6 @@
         <p class="sub">AI-powered penetration testing assistant</p>
         <p class="desc">ReconAI helps security testers find weak spots in a network. It runs network scans, then uses an LLM (large language model) to turn the raw results into a report anyone can read: each finding gets a plain description, a risk level, recommended fixes and the attack chains an attacker could use.</p>
         <ul class="tags"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li><li>LLM APIs</li></ul>
-        <details><summary>What I did</summary><ul><li>Front-end developer on a team of three, building the React and TypeScript interface for running scans and reviewing findings and scan history.</li><li>Nmap scan results go to an LLM, which writes each finding up with a description, risk level, fixes and possible attack chains, while progress streams to the browser live.</li><li>New checks (subdomains, SPF/DKIM/DMARC, SSH, SMB) plug in as modules that all return the same JSON shape.</li><li>Comfortable across the stack, including the FastAPI backend and the Docker Compose setup.</li></ul></details>
       </div>
     </article>
 
@@ -110,7 +109,6 @@
         <p class="sub">Network logging for medical device troubleshooting</p>
         <p class="desc">A tool that records network traffic automatically. As soon as the computer starts, it begins capturing traffic on three network connections and saves the results into organized Excel files, so engineers have logs ready when troubleshooting medical devices.</p>
         <ul class="tags"><li>Wireshark</li><li>Linux/Ubuntu</li><li>Scripting</li><li>Networking</li></ul>
-        <details><summary>What I did</summary><ul><li>Wrote a script that starts Wireshark captures on three network interfaces automatically when an Ubuntu machine boots.</li><li>Saves each interface's logs to Excel files in separate folders, so nobody has to start captures by hand.</li><li>Built during my Clinical Systems Engineer co-op to support troubleshooting of networked medical devices.</li></ul></details>
       </div>
     </article>
 
@@ -122,7 +120,6 @@
         <p class="sub">Healthcare insurance verification</p>
         <p class="desc">A tool that checks whether a patient's treatment is likely to be approved by their insurance before it happens (prior authorization). It checks each case against insurance rules and shows where every case stands.</p>
         <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Streamlit</li><li>Testing</li></ul>
-        <details><summary>What I did</summary><ul><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks backed by tests.</li><li>Built the Streamlit case-status screen and documented how the app behaves and what the tests showed.</li><li>Covered malformed and invalid inputs with dedicated tests.</li></ul></details>
       </div>
     </article>
 
@@ -134,7 +131,6 @@
         <p class="sub">Web app for booking tutors</p>
         <p class="desc">A website that connects students with peer tutors. Students search for tutors by subject, book sessions and rate their tutors, and both students and tutors get their own dashboard.</p>
         <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>REST APIs</li></ul>
-        <details><summary>What I did</summary><ul><li>Co-built a web app where students and tutors sign up, search by subject, book sessions and rate tutors.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built role-based dashboards and redesigned the scheduling cards.</li></ul></details>
       </div>
     </article>
 
@@ -146,7 +142,6 @@
         <p class="sub">Live network traffic monitor for smart-home networks</p>
         <p class="desc">A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
         <ul class="tags"><li>Python</li><li>Scapy</li><li>pytest</li><li>GitHub Actions</li></ul>
-        <details><summary>What I did</summary><ul><li>Captures live IPv4 traffic with Scapy and analyzes it in rolling 10-second windows with rule-based detection.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Prints alerts in real time and logs them to CSV with source, destination, severity and description.</li><li>Covered by a pytest suite that runs automatically on every push through GitHub Actions.</li></ul></details>
       </div>
     </article>
   </div>
