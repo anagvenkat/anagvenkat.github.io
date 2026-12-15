@@ -102,15 +102,8 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .info h3{font-size:clamp(30px,3.6vw,46px)}
 .sub{color:var(--muted);font-weight:500;margin:10px 0 18px}
 .desc{font-size:18px;margin:0 0 20px}
-.tags{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--sage);color:var(--forest)}
-details{border-top:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:800 24px var(--display);color:var(--coral);transition:transform .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details ul{margin:0 0 8px;padding-left:20px;color:var(--muted)}
-details li{margin-bottom:8px}
 @media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .art{order:0}.art{aspect-ratio:16/10}}
 
 /* ---------- Experience ---------- */
@@ -142,7 +135,7 @@ footer{padding:28px 0;font-size:14px;color:#bcd2c3;background:var(--forest);bord
 /* ---------- Motion ---------- */
 .reveal{opacity:0;transform:translateY(32px);transition:opacity .8s,transform .8s}
 .reveal.in{opacity:1;transform:none}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
