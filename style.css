@@ -69,7 +69,7 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .about-grid .edu-school{color:#fff}
 .about-grid .edu-place{color:#bcd2c3}
 .edu-big{font-family:var(--display);font-stretch:125%;font-weight:900;font-size:clamp(84px,9vw,124px);line-height:.85;margin:0;letter-spacing:-.04em}
-.edu-head h3{font-size:clamp(26px,2.6vw,34px);margin-top:6px}
+.edu-head h3{font-size:clamp(40px,4.6vw,60px);line-height:.95;margin-top:10px;padding-right:70px}
 .edu-seal{position:absolute;right:-22px;top:-30px;width:118px;height:118px;animation:spin 18s linear infinite}
 .edu-seal circle{fill:var(--coral);stroke:none}
 .edu-seal text{fill:#fff;stroke:none;font:700 13px Inter,sans-serif;letter-spacing:.1em}
