@@ -62,22 +62,30 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .statement em{font-style:normal;color:var(--forest);background:linear-gradient(transparent 62%,rgba(255,107,61,.35) 62%)}
 .about-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
 .about-grid p{color:var(--muted);margin-top:0}
-.edu{background:radial-gradient(circle at 100% 0%,rgba(201,242,123,.22),transparent 45%),var(--forest);color:#fff;border-radius:28px;padding:34px;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(21,58,40,.28)}
-.edu>*{position:relative}
-.edu .edu-year{position:absolute;right:-10px;bottom:-46px;font-family:var(--display);font-stretch:125%;font-weight:900;font-size:190px;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(201,242,123,.22);pointer-events:none;letter-spacing:-.04em}
-.edu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
-.edu-icon{width:54px;height:54px;border-radius:50%;background:var(--lime);color:var(--forest);display:grid;place-items:center}
-.edu-icon svg{width:28px;height:28px;stroke-width:1.8}
-.edu-badge{background:var(--coral);color:#fff;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;padding:8px 14px;border-radius:999px;transform:rotate(3deg);box-shadow:0 6px 16px rgba(0,0,0,.2)}
-.edu .label{color:var(--lime);margin-bottom:6px}
-.edu h3{font-size:30px;margin-bottom:10px}
-.edu p{color:#dbe8df;margin:0}
-.edu .edu-school{font-size:18px;line-height:1.35;color:#fff;font-weight:600}
-.edu-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin-top:4px!important}
-.edu-meta span+span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin:0 12px 2px -6px;vertical-align:middle}
-.edu .edu-sub{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);font-weight:700}
-.edu-chips{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
-.edu-chips li{border:1px solid rgba(201,242,123,.45);color:#eef6e6;border-radius:999px;padding:5px 12px;font-size:13.5px;background:rgba(255,255,255,.04)}
+.edu{position:relative;border-radius:26px;box-shadow:14px 14px 0 var(--coral)}
+.edu-head{position:relative;background:var(--lime);color:var(--forest);padding:30px 34px 26px;border-radius:26px 26px 0 0}
+.edu-head .label{color:var(--forest);opacity:.75;margin:0 0 4px;letter-spacing:.12em;text-transform:uppercase;font-size:12px;font-weight:700}
+.about-grid .edu-big{color:var(--forest)}
+.about-grid .edu-school{color:#fff}
+.about-grid .edu-place{color:#bcd2c3}
+.edu-big{font-family:var(--display);font-stretch:125%;font-weight:900;font-size:clamp(84px,9vw,124px);line-height:.85;margin:0;letter-spacing:-.04em}
+.edu-head h3{font-size:clamp(26px,2.6vw,34px);margin-top:6px}
+.edu-seal{position:absolute;right:-22px;top:-30px;width:118px;height:118px;animation:spin 18s linear infinite}
+.edu-seal circle{fill:var(--coral);stroke:none}
+.edu-seal text{fill:#fff;stroke:none;font:700 13px Inter,sans-serif;letter-spacing:.1em}
+.edu-seal .star{fill:#fff;stroke:none}
+@media(max-width:600px){.edu-seal{right:-6px;top:-36px;width:96px;height:96px}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.edu-body{background:var(--forest);color:#fff;padding:26px 34px 30px;border-radius:0 0 26px 26px}
+.edu-body p{margin:0}
+.edu-school{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.25}
+.edu-place{color:#bcd2c3;font-size:15px;margin-top:4px!important}
+.edu-line{display:flex;align-items:center;gap:6px;margin:22px 0 22px;font-family:var(--display);font-weight:800;font-size:15px;color:var(--lime)}
+.edu-line i{flex:1;height:8px;border-radius:99px;background:var(--lime)}
+.edu-line i:nth-of-type(odd){opacity:.75}
+.edu-line span:first-child{margin-right:6px}.edu-line span:last-child{margin-left:6px}
+.edu-chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.edu-chips li{border:1px solid rgba(201,242,123,.45);color:#eef6e6;border-radius:999px;padding:5px 12px;font-size:13.5px}
 .course{font-size:15px;border-top:1px solid rgba(255,255,255,.2);padding-top:14px;margin-bottom:0}
 @media(max-width:860px){.about-grid{grid-template-columns:minmax(0,1fr)}}
 
@@ -157,6 +165,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
   .reveal{opacity:1;transform:none;transition:none}
   .dot{animation:none}
   .art,.art svg,.art::before,.btn{transition:none}
+  .edu-seal{animation:none}
 }
 
 /* ---------- Curved section dividers ---------- */
