@@ -113,7 +113,6 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .org{color:#bcd2c3;margin:8px 0 16px}
 .jobs ul{margin:0;padding-left:20px;color:#dbe8df}
 .jobs ul li{margin-bottom:8px}
-.note{font:700 clamp(18px,1.8vw,22px)/1.35 var(--display);font-stretch:112%;margin:22px 0 0;padding-left:18px;border-left:4px solid var(--coral)}
 @media(max-width:760px){.jobs>li{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- Contact ---------- */
