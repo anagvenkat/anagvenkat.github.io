@@ -47,23 +47,6 @@
     setTimeout(() => { copy.textContent = 'Copy email'; }, 1800);
   });
 
-  // ---------- Draggable stickers in the hero (desktop only) ----------
-  const wide = matchMedia('(min-width: 861px)');
-  document.querySelectorAll('.stk').forEach(st => {
-    let sx, sy, ox, oy;
-    st.addEventListener('pointerdown', e => {
-      if (!wide.matches) return;
-      st.setPointerCapture(e.pointerId); st.classList.add('drag');
-      sx = e.clientX; sy = e.clientY; ox = st.offsetLeft; oy = st.offsetTop;
-    });
-    st.addEventListener('pointermove', e => {
-      if (!st.classList.contains('drag')) return;
-      st.style.left = ox + e.clientX - sx + 'px'; st.style.top = oy + e.clientY - sy + 'px';
-    });
-    const drop = () => st.classList.remove('drag');
-    st.addEventListener('pointerup', drop); st.addEventListener('pointercancel', drop);
-  });
-
   // ---------- Spotlight that follows the cursor on skill tiles ----------
   document.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove', e => {
     const r = t.getBoundingClientRect();

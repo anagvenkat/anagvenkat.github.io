@@ -229,39 +229,10 @@ section:nth-of-type(even):not(.hero)::before{transform:scaleX(-1)}
 .ink{background:url(images/grain.svg),url(images/topo-light.svg) right -260px center/950px no-repeat,url(images/topo-light.svg) left -500px bottom -500px/900px no-repeat,radial-gradient(circle at 0% 100%,rgba(45,110,75,.8),transparent 50%),radial-gradient(circle at 90% 50%,rgba(201,242,123,.12),transparent 35%),var(--deep)}
 .contact{background:url(images/grain.svg),radial-gradient(circle at 85% 30%,rgba(201,242,123,.3),transparent 42%),url(images/topo-light.svg) left -300px bottom -300px/900px no-repeat,url(images/topo-light.svg) right -400px top -350px/850px no-repeat,var(--forest)}
 
-/* ---------- Hero extras: name badge, stickers, highlighted tagline ---------- */
+/* ---------- Hero extras: highlighted tagline ---------- */
 .hero-name{position:relative;display:block;width:fit-content}
 .hero h1 .stop{color:var(--lime)}
-.hero-badge{position:absolute;left:calc(100% + 28px);bottom:6px;width:136px;height:136px;display:grid;place-items:center;text-decoration:none;color:var(--forest)}
-.hero-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 16s linear infinite;stroke:none}
-.hero-badge .bg{fill:var(--lime)}
-.hero-badge text{fill:var(--forest);font:700 11.500px Inter,sans-serif;letter-spacing:.12em}
-.hero-badge .arrow{position:relative;width:46px;height:46px;border-radius:50%;background:var(--forest);color:var(--lime);display:grid;place-items:center;font-size:22px;font-weight:700;transition:transform .3s}
-.hero-badge:hover .arrow{transform:translateY(4px)}
-.stickers{position:absolute;right:clamp(18px,4vw,48px);top:30px;width:34%;height:330px;z-index:2}
-.stk{position:absolute;font:700 17px var(--display);font-stretch:112%;padding:10px 18px;border-radius:999px;white-space:nowrap;cursor:grab;user-select:none;touch-action:none;
-  box-shadow:0 10px 24px rgba(0,0,0,.25);transition:box-shadow .2s,scale .2s}
-.stk:hover{scale:1.06}
-.stk.drag{cursor:grabbing;box-shadow:0 20px 40px rgba(0,0,0,.35);scale:1.1;z-index:3}
-.k1{left:4%;top:4%;background:var(--lime);color:var(--forest);rotate:-8deg}
-.k2{left:46%;top:14%;background:#fff;color:var(--forest);rotate:5deg}
-.k3{left:8%;top:34%;background:var(--coral);color:#fff;rotate:-4deg}
-.k4{left:50%;top:44%;background:#fdfaf2;color:var(--forest);rotate:3deg;border-radius:14px}
-.k5{left:12%;top:68%;background:#21573a;color:var(--lime);rotate:-6deg;border:1.5px solid var(--lime)}
-.k6{left:64%;top:76%;background:var(--lime);color:var(--forest);rotate:9deg;border-radius:14px}
-.stk-hint{position:absolute;left:30%;top:98%;font-size:13px;color:#bcd2c3;font-style:italic}
-.stk-hint::before{content:"↖ "}
 .tagline mark{background:linear-gradient(transparent 62%,rgba(201,242,123,.45) 62%);color:#fff;padding:0 2px}
-@media(max-width:1100px){.stickers{width:30%}.hero-badge{width:112px;height:112px;left:calc(100% + 18px)}}
-@media(max-width:860px){
-  .hero-name{display:flex;align-items:center;gap:18px}
-  .hero-badge{position:relative;left:auto;bottom:auto;flex:none;width:96px;height:96px}
-  .hero-badge text{font-size:11.500px}
-  .stickers{position:static;width:auto;height:auto;display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-  .stk{position:static;font-size:14px;padding:7px 14px;cursor:default;touch-action:auto}
-  .stk-hint{display:none}
-}
-@media(max-width:400px){.hero-badge{width:84px;height:84px}.hero-badge .arrow{width:38px;height:38px;font-size:18px}}
 
 /* ---------- About extras ---------- */
 #about .statement{max-width:24ch}
@@ -299,9 +270,9 @@ section:nth-of-type(even):not(.hero)::before{transform:scaleX(-1)}
 .foot a{color:var(--lime);text-decoration:none;font-weight:600}
 
 @media(prefers-reduced-motion:reduce){
-  .hero-badge svg{animation:none}
   .pc-mgh .beat{stroke-dashoffset:0}
   .tile,.postcard,.letter,.envelope{transition:none}
 }
 .contact-grid h2{font-size:clamp(56px,8.4vw,124px)}
 .contact-grid .mail a{font-size:clamp(22px,2.9vw,40px)}
+#about .about-grid{margin-top:34px}
