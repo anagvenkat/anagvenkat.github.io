@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anag Venkat | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a class="logo" href="#home">anag venkat<span>.</span></a>
+  <nav>
+    <a href="#home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a href="#about" title="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span></a>
+    <a href="#skills" title="Skills"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><span>Skills</span></a>
+    <a href="#projects" title="Projects"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Projects</span></a>
+    <a href="#experience" title="Experience"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span>Experience</span></a>
+    <a href="#contact" title="Contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hi">Hi, I'm</p>
+      <h1>Anag Venkat</h1>
+      <p class="tagline">Software engineer and 2026 Computer Science graduate building practical software for healthcare, security and the cloud.</p>
+      <a class="btn" href="#about">Let's chat <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="social">
+        <a href="mailto:anagvenkat33@gmail.com" title="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        <a href="https://www.linkedin.com/in/anagkishan-venkat/" title="LinkedIn"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        <a href="https://github.com/anagvenkat" title="GitHub"><svg viewBox="0 0 24 24" class="fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+      </div>
+    </div>
+    <figure class="model">
+      <canvas id="model" aria-label="Rotating wireframe model"></canvas>
+      <figcaption>Click and drag to spin the model</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2>About me</h2>
+      <p class="lead">I'm a software engineer and 2026 Computer Science graduate from Wentworth Institute of Technology. I've worked on both sides of healthcare tech: keeping clinical systems and medical devices running at Massachusetts General Hospital, and supporting faculty and staff at Harvard University IT.</p>
+      <p>I'm most comfortable writing Python backend code with FastAPI and PostgreSQL, troubleshooting networks, and automating manual work. I enjoy building practical software that solves real-world problems.</p>
+      <p>I'm currently looking for full-time roles across computer science, including software engineering, backend development, IT, cybersecurity, analyst roles, healthcare technology, cloud and platform engineering, and DevOps.</p>
+    </div>
+    <aside class="facts">
+      <div class="fact">
+        <h3>Education</h3>
+        <p><strong>B.S. in Computer Science</strong> · Dean's List<br>Wentworth Institute of Technology, Boston<br>Sep 2022 – Aug 2026</p>
+        <p class="course">Coursework: Software Engineering, Web Development, IoT Security, Operating Systems, Databases, Algorithms</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="band">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="fact">
+        <h3>Languages</h3>
+        <ul class="chips"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>HTML/CSS</li><li>Java</li><li>C</li><li>C++</li></ul>
+      </div>
+      <div class="fact">
+        <h3>Frameworks</h3>
+        <ul class="chips"><li>FastAPI</li><li>Pydantic</li><li>React</li><li>Node.js</li><li>Express</li><li>Streamlit</li><li>SQLAlchemy</li><li>Alembic</li></ul>
+      </div>
+      <div class="fact">
+        <h3>Databases</h3>
+        <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul>
+      </div>
+      <div class="fact">
+        <h3>Tools and infrastructure</h3>
+        <ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>Docker Compose</li><li>Linux/Ubuntu</li><li>Postman</li></ul>
+      </div>
+      <div class="fact">
+        <h3>Networking and security</h3>
+        <ul class="chips"><li>Wireshark</li><li>Nmap</li><li>Scapy</li><li>TCP/IP</li><li>MQTT</li></ul>
+      </div>
+      <div class="fact">
+        <h3>Enterprise IT</h3>
+        <ul class="chips"><li>ServiceNow</li><li>SCCM</li><li>Jamf</li><li>Windows</li><li>macOS</li><li>Tier 1/2 support</li><li>Medical device integration</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="thumb t1"><svg viewBox="0 0 200 120"><path d="M100 15l45 15v30c0 25-20 40-45 48-25-8-45-23-45-48V30z"/><circle cx="100" cy="58" r="14"/><path d="M110 68l14 14"/></svg></div>
+        <div class="body">
+          <h3>ReconAI</h3>
+          <p class="sub">AI-powered penetration testing assistant · Front-end developer</p>
+          <p class="tags">React | TypeScript | FastAPI | PostgreSQL | Docker Compose | LLM APIs</p>
+          <ul><li>Front-end developer on a team of three, building the React and TypeScript interface for running scans and reviewing findings and scan history.</li><li>The platform connects Nmap scans to an LLM that matches results to known CVEs and suggests fixes, streaming progress to the browser live.</li><li>New checks (subdomains, SPF/DKIM/DMARC, SSH, SMB) plug in as modules that all return the same JSON shape.</li><li>Comfortable across the stack, including the FastAPI backend and the Docker Compose setup.</li></ul>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="thumb t2"><svg viewBox="0 0 200 120"><path d="M20 60h25l10-25 15 50 15-40 10 15h85"/><rect x="40" y="90" width="30" height="14" rx="3"/><rect x="85" y="90" width="30" height="14" rx="3"/><rect x="130" y="90" width="30" height="14" rx="3"/></svg></div>
+        <div class="body">
+          <h3>Automated Wireshark Capture</h3>
+          <p class="sub">Network logging at Massachusetts General Hospital</p>
+          <p class="tags">Wireshark | Linux/Ubuntu | Scripting | Networking</p>
+          <ul><li>Wrote a script that starts Wireshark captures on three network interfaces automatically when an Ubuntu machine boots.</li><li>Saves each interface&#x27;s logs to Excel files in separate folders, so nobody has to start captures by hand.</li><li>Built during my Clinical Systems Engineer co-op to support troubleshooting of networked medical devices.</li></ul>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="thumb t2"><svg viewBox="0 0 200 120"><rect x="50" y="20" width="100" height="84" rx="8"/><path d="M70 45h60M70 62h60M70 79h35"/><path d="M128 80l8 8 16-18"/></svg></div>
+        <div class="body">
+          <h3>NeighborHealth Prior Authorization Tool</h3>
+          <p class="sub">Healthcare insurance verification</p>
+          <p class="tags">Python | FastAPI | PostgreSQL | Streamlit | Testing</p>
+          <ul><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks backed by tests.</li><li>Built the Streamlit case-status screen and documented how the app behaves and what the tests showed.</li><li>Covered malformed and invalid inputs with dedicated tests.</li></ul>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="thumb t4"><svg viewBox="0 0 200 120"><circle cx="70" cy="45" r="16"/><circle cx="130" cy="45" r="16"/><path d="M40 100c0-18 14-28 30-28s30 10 30 28M100 100c0-18 14-28 30-28s30 10 30 28"/></svg></div>
+        <div class="body">
+          <h3>Peer Tutoring Platform</h3>
+          <p class="sub">Web app for booking tutors</p>
+          <p class="tags">JavaScript | Node.js | Express | MySQL | REST APIs</p>
+          <ul><li>Co-built a web app where students and tutors sign up, search by subject, book sessions and rate tutors.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built role-based dashboards and redesigned the scheduling cards.</li></ul>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="thumb t3"><svg viewBox="0 0 200 120"><path d="M55 60l45-35 45 35v45H55z"/><rect x="88" y="75" width="24" height="30"/><path d="M150 30a20 20 0 0 1 20 20M150 18a32 32 0 0 1 32 32"/></svg></div>
+        <div class="body">
+          <h3>Smart-Home IoT Intrusion Detection System</h3>
+          <p class="sub">Live network traffic monitor for smart-home networks</p>
+          <p class="tags">Python | Scapy | pytest | GitHub Actions</p>
+          <ul><li>Captures live IPv4 traffic with Scapy and analyzes it in rolling 10-second windows with rule-based detection.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Prints alerts in real time and logs them to CSV with source, destination, severity and description.</li><li>Covered by a pytest suite that runs automatically on every push through GitHub Actions.</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="when">Aug 2025 – Dec 2025</span>
+        <div>
+          <h3>Technical Support Engineer</h3>
+          <p class="org">Harvard University IT · Co-op · Cambridge, MA</p>
+          <ul><li>Provided Tier 1 and 2 support for Harvard Yard faculty, administrators and VIP staff, resolving ServiceNow tickets for software, hardware, account access and connectivity, in person and remotely.</li><li>Tested an enterprise Wi-Fi API upgrade, reproduced integration defects and walked engineers through the results.</li><li>Imaged, deployed and retired Windows and Mac devices with SCCM and Jamf for secure, consistent setups.</li></ul>
+          <p class="note">Received positive user feedback for thoughtful, prompt and excellent support.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="when">Jan 2025 – Apr 2025</span>
+        <div>
+          <h3>Clinical Systems Engineer</h3>
+          <p class="org">Massachusetts General Hospital · Co-op · Boston, MA</p>
+          <ul><li>Supported Biomedical Technology Services with frontline troubleshooting for networked medical devices and Epic-connected clinical workflows.</li><li>Wrote a script that starts Wireshark captures on three network interfaces at boot and saves the logs to Excel, removing a manual step.</li><li>Analyzed packet captures and system logs to track down connectivity and data-flow problems.</li><li>Helped evaluate capital equipment, trained staff and supported regulatory compliance in high-acuity care areas.</li></ul>
+          <p class="note">Earned an “Above Average” overall supervisor rating with multiple “Outstanding” marks.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="lead">I'm looking for full-time roles in software engineering, IT, cybersecurity, analysis, cloud and DevOps. The fastest way to reach me is email.</p>
+    <div class="links">
+      <a href="mailto:anagvenkat33@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>anagvenkat33@gmail.com</a>
+      <a href="https://www.linkedin.com/in/anagkishan-venkat/"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://github.com/anagvenkat"><svg viewBox="0 0 24 24" class="fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>github.com/anagvenkat</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Anag Venkat · Built with HTML, CSS and JavaScript</div>
+</footer>
+
+<script src="script.js?v=4"></script>
+</body>
+</html>
