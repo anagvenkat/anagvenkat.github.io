@@ -99,6 +99,7 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .a3{background:var(--sage);color:var(--forest)}
 .a4{background:var(--ink);color:var(--coral)}
 .a5{background:#21573a;color:#fff}
+.a6{background:var(--lime);color:var(--forest)}
 .kind{font-size:14px;font-weight:600;color:var(--coral);margin:0 0 12px}
 .info h3{font-size:clamp(30px,3.6vw,46px)}
 .sub{color:var(--muted);font-weight:500;margin:10px 0 18px}
