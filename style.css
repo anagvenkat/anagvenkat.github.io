@@ -32,7 +32,7 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;
   padding:14px clamp(18px,4vw,48px);background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .logo{font:800 20px var(--display);font-stretch:112%;text-decoration:none;white-space:nowrap}
-.nav nav{display:flex;gap:4px}
+.nav nav{display:flex;gap:4px;margin-left:auto}
 .nav nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 14px;border-radius:999px;color:var(--muted);transition:color .2s,background .2s}
 .nav nav a:hover,.nav nav a.on{color:var(--ink);background:var(--sage)}
 .pill{background:var(--forest);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;white-space:nowrap;transition:background .2s}
