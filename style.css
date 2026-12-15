@@ -115,3 +115,4 @@ a:focus-visible,canvas:focus-visible{outline:3px solid var(--coral);outline-offs
 .body ul li,.timeline ul li{margin-bottom:6px}
 .note{font-style:italic;border-left:3px solid var(--coral);padding-left:12px;color:var(--muted)}
 @media(max-width:440px){.logo{display:none}.nav{justify-content:center}}
+.body .desc{color:var(--ink)}
