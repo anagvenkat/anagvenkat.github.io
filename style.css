@@ -72,7 +72,7 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 /* ---------- Skills ---------- */
 .sage{background:var(--sage)}
 .stone{background:#e3e7e1}
-.mist{background:#eef4e0}
+.mist{background:#d3e2b4}
 .stone .tags li{background:#fff}
 .skills{margin:0;border-top:2px solid var(--ink)}
 .skills>div{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:center}
