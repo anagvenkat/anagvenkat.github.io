@@ -210,9 +210,10 @@ section{padding:clamp(80px,11vw,140px) 0;position:relative}
 .job{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(28px,4vw,48px) 0;border-top:1px solid rgba(255,255,255,.18)}
 .job:first-child{border-top:2px solid rgba(255,255,255,.8)}
 .job:nth-child(even) .postcard{order:2;transform:rotate(2deg)}
-.postcard{position:relative;margin:0;background:#fdfaf2;padding:12px 12px 46px;border-radius:14px;box-shadow:0 26px 60px rgba(0,0,0,.4);transform:rotate(-2deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.postcard{position:relative;margin:0;background:#fdfaf2;padding:12px;border-radius:14px;box-shadow:0 26px 60px rgba(0,0,0,.4);transform:rotate(-2deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .job:hover .postcard{transform:rotate(0) translateY(-6px)}
-.scene{display:block;width:100%;height:auto;border-radius:8px;stroke:none;fill:none}
+.scene{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.pc-mgh .scene{object-position:50% 80%}
 .pc-mgh .beat{stroke-dasharray:420;stroke-dashoffset:420;animation:beat 3.500s ease-in-out infinite}
 @keyframes beat{0%{stroke-dashoffset:420}55%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-420}}
 .postcard figcaption{position:absolute;left:18px;bottom:11px;font:800 17px var(--display);font-stretch:112%;color:var(--forest);letter-spacing:-.01em}
