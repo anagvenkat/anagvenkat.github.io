@@ -324,3 +324,14 @@ section:nth-of-type(even):not(.hero)::before{transform:scaleX(-1)}
 .links a:hover{background:none;color:var(--lime)}
 .env-back,.env-front{border-radius:4px}
 .letter{border-radius:3px}
+
+/* ---------- Type pass: Bricolage Grotesque body, Archivo for UI ---------- */
+:root{--body:"Bricolage Grotesque",system-ui,sans-serif;--ui:"Archivo","Arial Narrow",sans-serif}
+body{font-family:var(--body);font-size:18px;line-height:1.6}
+.nav nav a,.pill,.btn,.avail,.label,.kind,.tags li,.mail button,.links a,.edu-chips li,.facts li,.edu-place,.org,footer,.sub,.when{font-family:var(--ui);font-stretch:100%}
+.label{letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.tagline{font-family:var(--body);font-size:clamp(20px,2.3vw,27px);line-height:1.38}
+.desc{font-size:19px}
+.chips li{font-family:var(--body);font-size:18px;font-weight:500}
+.win{font-family:var(--body);font-weight:500}
+.letter em{font-family:var(--body)}
