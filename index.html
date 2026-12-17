@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800;125,800&family=Outfit:wght@700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=49">
+<link rel="stylesheet" href="style.css?v=50">
 </head>
 <body>
 
@@ -17,27 +17,25 @@
   <nav>
     <span class="nav-glide" aria-hidden="true"></span>
     <a href="#about">About</a>
-    <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
   </nav>
-  <a class="pill" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+  <a class="pill" href="#contact">Email me</a>
   <span class="nav-progress" aria-hidden="true"></span>
 </header>
 
 <main>
 <!-- ============ HERO ============ -->
 <section id="home" class="hero">
-  <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap hero-in">
-    <p class="avail"><span class="dot"></span>Available for full-time roles</p>
+    <p class="avail"><b>Right now:</b> looking for a full-time job</p>
     <div class="hero-name">
       <h1>Anag<br>Venkat<span class="stop">.</span></h1>
     </div>
     <div class="hero-row">
-      <p class="tagline">Software engineer and 2026 Computer Science graduate building practical software for healthcare, security, AI and the cloud.</p>
+      <p class="tagline">I'm a software engineer who finished a CS degree at Wentworth in 2026. I like writing the small tool that saves someone a manual step, and I've spent my co-ops keeping hospital and university systems running.</p>
       <div class="hero-cta">
-        <a class="btn" href="#projects">See my work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="#projects">See what I've built <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <div class="social">
           <a href="mailto:anagvenkat33@gmail.com" title="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
           <a href="https://www.linkedin.com/in/anagkishan-venkat/" title="LinkedIn"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
@@ -53,16 +51,13 @@
   <div class="wrap">
     <p class="label">About Me</p>
     <div class="about-grid">
-      <div class="reveal about-text">
+      <div class="about-text">
         <figure class="me"><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="images/anag-graduation.webp" width="800" height="1000" alt="Anag Venkat in graduation robes holding a Wentworth Institute of Technology diploma cover" loading="lazy"><figcaption>Class of '26</figcaption></figure>
-        <p>I'm a software engineer and 2026 Computer Science graduate from Wentworth Institute of Technology. I've worked on both sides of healthcare tech: keeping clinical systems and medical devices running at Massachusetts General Hospital, and supporting faculty and staff at Harvard University IT. I'm most comfortable writing Python backend code with FastAPI and PostgreSQL, troubleshooting networks, and automating manual work. I enjoy building practical software that solves real-world problems.</p>
-        <p>I'm currently looking for full-time roles across computer science, including software engineering, backend development, IT, cybersecurity, analyst roles, healthcare technology, cloud and platform engineering, and DevOps.</p>
-        <ul class="facts">
-          <li><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.500 9 2.500 12 0v-5M22 9v6"/></svg>B.S. Computer Science '26</li>
-          <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Open to full-time roles</li>
-        </ul>
+        <p>I finished my Computer Science degree at Wentworth Institute of Technology in August 2026. Along the way I did two co-ops. At Mass General I kept networked medical devices talking to the clinical systems around them. At Harvard University IT I fixed whatever faculty and staff needed fixed that day, in person and remotely.</p>
+        <p>Most of the code I write on my own is Python: FastAPI backends with PostgreSQL behind them. My favorite kind of work is a script that quietly removes a chore, like the one I wrote at MGH that starts network captures by itself every time a machine boots.</p>
+        <p>I'm looking for a full-time job in software engineering, backend, IT, security, healthcare tech, cloud or DevOps.</p>
       </div>
-      <aside class="edu reveal">
+      <aside class="edu">
         <div class="edu-head">
           <p class="label">Education · Bachelor of Science</p>
           <h3>Computer<br>Science</h3>
@@ -75,40 +70,16 @@
         </div>
       </aside>
     </div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section id="skills" class="sage">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Skills</h2>
-    </div>
-    <div class="bento">
-      <article class="tile t-lang reveal">
-        <h3>Languages</h3>
-        <ul class="chips"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>HTML/CSS</li><li>Java</li><li>C</li><li>C++</li></ul>
-      </article>
-      <article class="tile t-fw reveal">
-        <h3>Frameworks</h3>
-        <ul class="chips"><li>FastAPI</li><li>Pydantic</li><li>React</li><li>Node.js</li><li>Express</li><li>Streamlit</li><li>SQLAlchemy</li><li>Alembic</li></ul>
-      </article>
-      <article class="tile t-db reveal">
-        <h3>Databases</h3>
-        <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul>
-      </article>
-      <article class="tile t-tools reveal">
-        <h3>Tools and infrastructure</h3>
-        <ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>Docker Compose</li><li>Linux/Ubuntu</li><li>Postman</li></ul>
-      </article>
-      <article class="tile t-net reveal">
-        <h3>Networking and security</h3>
-        <ul class="chips"><li>Wireshark</li><li>Nmap</li><li>Scapy</li><li>TCP/IP</li><li>MQTT</li></ul>
-      </article>
-      <article class="tile t-it reveal">
-        <h3>Enterprise IT</h3>
-        <ul class="chips"><li>ServiceNow</li><li>SCCM</li><li>Jamf</li><li>Windows</li><li>macOS</li><li>Tier 1/2 support</li><li>Medical device integration</li></ul>
-      </article>
+    <div id="skills" class="toolbox">
+      <h3>Tools I've used</h3>
+      <dl>
+        <dt>Languages</dt><dd>Python, JavaScript, TypeScript, SQL, HTML/CSS, Java, C, C++</dd>
+        <dt>Frameworks</dt><dd>FastAPI, Pydantic, SQLAlchemy, Alembic, React, Node.js, Express, Streamlit</dd>
+        <dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB</dd>
+        <dt>Infrastructure</dt><dd>Git, GitHub, Docker, Docker Compose, Linux/Ubuntu, Postman</dd>
+        <dt>Networking</dt><dd>Wireshark, Nmap, Scapy, TCP/IP, MQTT</dd>
+        <dt>IT</dt><dd>ServiceNow, SCCM, Jamf, Windows, macOS, Tier 1/2 support, medical device integration</dd>
+      </dl>
     </div>
   </div>
 </section>
@@ -120,74 +91,63 @@
       <h2>Projects</h2>
     </div>
 
-    <article class="proj reveal">
+    <article class="proj proj-feature">
       <div class="art a1 shot"><img src="images/reconai-analysis.webp" width="1800" height="1125" loading="lazy" alt="ReconAI showing an AI analysis of a completed scan: a plain-English summary and findings ranked from critical to low"></div>
       <div class="info">
         <p class="kind">Security · AI · Front-end developer</p>
         <h3>ReconAI</h3>
-        <p class="sub">AI-powered penetration testing assistant</p>
-        <p class="desc">ReconAI helps security testers find weak spots in a network. It runs network scans, then uses an LLM (large language model) to turn the raw results into a report anyone can read: each finding gets a plain description, a risk level, recommended fixes and the attack chains an attacker could use.</p>
-        <ul class="points"><li>Built the React and TypeScript front end on a team of three: running scans, watching progress stream in live, and reviewing findings and scan history.</li><li>Nmap results go to an LLM that writes up each finding with a description, risk level, fixes and possible attack chains.</li><li>Checks like subdomain discovery, SPF/DKIM/DMARC, SSH and SMB plug in as modules that all return the same JSON shape.</li><li>Comfortable across the rest of the stack too, including the FastAPI backend, PostgreSQL storage and Docker Compose setup.</li></ul>
+        <p class="desc">My senior project, built with two classmates. ReconAI runs network scans against a target, then hands the raw results to an LLM that explains them in plain English: what's wrong, how bad it is, how to fix it, and how an attacker might chain the problems together.</p>
+        <ul class="points"><li>I built the React and TypeScript front end: starting scans, watching progress stream in live, and reading through findings and past scans.</li><li>Each check (subdomains, SPF/DKIM/DMARC, SSH, SMB) is a module that returns the same JSON shape, so adding a new one doesn't touch the rest.</li><li>I also worked in the FastAPI backend, the PostgreSQL storage and the Docker Compose setup when the team needed it.</li></ul>
         <ul class="tags"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li><li>LLM APIs</li></ul>
       </div>
     </article>
 
-    <article class="proj reveal">
+    <article class="proj proj-small">
       <div class="art a3"><svg viewBox="0 0 200 160"><rect x="52" y="22" width="96" height="116" rx="10"/><path d="M72 52h56M72 72h56M72 92h32"/><path d="M118 108l10 10 20-22"/></svg></div>
       <div class="info">
         <p class="kind">Healthcare</p>
         <h3>NeighborHealth Prior Authorization Tool</h3>
-        <p class="sub">Healthcare insurance verification</p>
-        <p class="desc">A tool that checks whether a patient's treatment is likely to be approved by their insurance before it happens (prior authorization). It checks each case against insurance rules and shows where every case stands.</p>
-        <ul class="points"><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks.</li><li>Built the Streamlit case-status screen that shows where each case stands.</li><li>Wrote dedicated tests for malformed and invalid inputs, and helped move data cleanly between the app and PostgreSQL.</li></ul>
+        <p class="desc">Checks whether insurance is likely to approve a treatment before it happens. I turned the insurance rules into Python validation checks and built the Streamlit screen that shows where each case stands, plus tests for the messy and invalid inputs.</p>
         <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Streamlit</li><li>Testing</li></ul>
       </div>
     </article>
 
-    <article class="proj reveal">
+    <article class="proj proj-small">
       <div class="art a4 shot"><img src="images/peer-tutoring-tutors.webp" width="1800" height="1125" loading="lazy" alt="Peer Tutoring Platform tutor search page listing tutors with their subject, experience, availability and rating"></div>
       <div class="info">
         <p class="kind">Web app</p>
         <h3>Peer Tutoring Platform</h3>
-        <p class="sub">Web app for booking tutors</p>
-        <p class="desc">A website that connects students with peer tutors. Students search for tutors by subject, book sessions and rate their tutors, and both students and tutors get their own dashboard.</p>
-        <ul class="points"><li>Co-built the app with one teammate: sign-up, subject search, session booking and tutor ratings.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built separate dashboards for students and tutors, fixed login errors, moved settings to environment variables and redesigned the scheduling cards.</li></ul>
+        <p class="desc">A site where students find tutors by subject, book sessions and leave ratings. I built it with one teammate. My parts were the Express routes, the MySQL schema linking students and tutors, and separate dashboards for each, plus fixing login bugs and redesigning the scheduling cards.</p>
         <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>REST APIs</li></ul>
       </div>
     </article>
 
-    <article class="proj reveal">
+    <article class="proj proj-small">
       <div class="art a2"><svg viewBox="0 0 200 160"><path d="M20 70h30l12-30 18 62 18-48 12 16h70"/><rect x="40" y="116" width="32" height="18" rx="4"/><rect x="84" y="116" width="32" height="18" rx="4"/><rect x="128" y="116" width="32" height="18" rx="4"/></svg></div>
       <div class="info">
         <p class="kind">Networking · Massachusetts General Hospital</p>
         <h3>Automated Wireshark Capture</h3>
-        <p class="sub">Network logging for medical device troubleshooting</p>
-        <p class="desc">A tool that records network traffic automatically. As soon as the computer starts, it begins capturing traffic on three network connections and saves the results into organized Excel files, so engineers have logs ready when troubleshooting medical devices.</p>
-        <ul class="points"><li>Starts Wireshark captures on three network interfaces automatically every time the Ubuntu machine boots.</li><li>Saves each interface's logs to Excel files in their own folders, so nobody has to start or sort captures by hand.</li><li>Used to track down connectivity and data-flow problems with networked medical devices during my MGH co-op.</li></ul>
+        <p class="desc">At MGH, engineers wanted network logs on hand whenever a medical device acted up, but someone had to remember to start a capture. I wrote a script that starts Wireshark on three interfaces every time the Ubuntu machine boots and saves each interface's logs to its own folder as Excel files.</p>
         <ul class="tags"><li>Wireshark</li><li>Linux/Ubuntu</li><li>Scripting</li><li>Networking</li></ul>
       </div>
     </article>
 
-    <article class="proj reveal">
+    <article class="proj proj-small">
       <div class="art a5 shot"><img src="images/iot-ids-alerts.webp?v=2" width="1800" height="775" loading="lazy" alt="Smart-Home IoT IDS running in a terminal and flagging a port scan, a SYN flood and a traffic spike on a test network"></div>
       <div class="info">
         <p class="kind">Security · IoT</p>
         <h3>Smart-Home IoT Intrusion Detection System</h3>
-        <p class="sub">Live network traffic monitor for smart-home networks</p>
-        <p class="desc">A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
-        <ul class="points"><li>Captures live IPv4 traffic with Scapy and checks it in rolling 10-second windows.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Logs every alert to CSV with time, source, destination, severity and description.</li><li>Backed by a pytest suite that runs on every push through GitHub Actions.</li></ul>
+        <p class="desc">Watches a smart-home network and raises an alert when it sees a port scan, a SYN flood or a sudden traffic spike. Scapy reads live traffic in 10-second windows, cooldowns stop it from repeating itself, every alert goes to a CSV, and a pytest suite runs on each push.</p>
         <ul class="tags"><li>Python</li><li>Scapy</li><li>pytest</li><li>GitHub Actions</li></ul>
       </div>
     </article>
 
-    <article class="proj reveal">
+    <article class="proj proj-small">
       <div class="art a6"><svg viewBox="0 0 200 160"><path d="M48 74q52-46 104 0M66 94q34-28 68 0M84 114q16-12 32 0"/><circle cx="100" cy="132" r="5"/><path d="M30 40c-10 0-10 8-10 18s-2 14-8 14c6 0 8 4 8 14s0 18 10 18M170 40c10 0 10 8 10 18s2 14 8 14c-6 0-8 4-8 14s0 18-10 18"/></svg></div>
       <div class="info">
         <p class="kind">Networking · Harvard University IT</p>
         <h3>Enterprise Wi-Fi API Upgrade</h3>
-        <p class="sub">Upgrading the API behind campus Wi-Fi</p>
-        <p class="desc">Harvard University IT upgraded the API behind its enterprise Wi-Fi. Serving on the VIP/Yard Team during my co-op, I helped the upgrade succeed in a live production environment.</p>
-        <ul class="points"><li>Learned new API tools and helped with troubleshooting, testing and implementation alongside senior leaders.</li><li>Resolved technical issues that came up during the upgrade and worked with teammates to test API functionality.</li><li>Reproduced integration defects and walked engineers through the results.</li><li>Documented the implementation steps for the API integration and upgrade tasks.</li></ul>
+        <p class="desc">During my Harvard IT co-op I helped test an upgrade to the API behind campus Wi-Fi, live in production. I reproduced integration bugs, walked engineers through what I found, and wrote down the implementation steps.</p>
         <ul class="tags"><li>APIs</li><li>Enterprise Wi-Fi</li><li>Testing</li><li>Troubleshooting</li><li>Documentation</li></ul>
       </div>
     </article>
@@ -201,7 +161,7 @@
       <h2>Experience</h2>
     </div>
     <ol class="jobs">
-      <li class="job reveal">
+      <li class="job">
         <figure class="postcard pc-harvard">
           <img class="scene" src="images/harvard-it.webp" width="1400" height="932" loading="lazy" alt="Harvard University Information Technology sign outside its office building">
         </figure>
@@ -214,7 +174,7 @@
           <ul class="tags"><li>ServiceNow</li><li>SCCM</li><li>Jamf</li><li>APIs</li><li>Tier 1/2 support</li></ul>
         </div>
       </li>
-      <li class="job reveal">
+      <li class="job">
         <figure class="postcard pc-mgh">
           <img class="scene" src="images/mgh.webp" width="1264" height="1120" loading="lazy" alt="Looking up at the Massachusetts General Hospital entrance and towers against a blue sky">
         </figure>
@@ -236,8 +196,8 @@
   <div class="wrap contact-grid">
     <div>
       <p class="label">Contact</p>
-      <h2>Let's work<br>together.</h2>
-      <p class="lead">I'm looking for full-time roles in software engineering, IT, cybersecurity, analysis, cloud and DevOps.</p>
+      <h2>Say hi.</h2>
+      <p class="lead">If you're hiring, or you just have a question about something on this page, email is the best way to reach me.</p>
       <div class="mail">
         <a href="mailto:anagvenkat33@gmail.com">anagvenkat33@gmail.com</a>
         <button type="button" id="copy">Copy email</button>
@@ -259,9 +219,9 @@
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© <span id="year"></span> Anag Venkat · Built with HTML, CSS and JavaScript</span><a href="#home">Back to top ↑</a></div>
+  <div class="wrap foot"><span>© <span id="year"></span> Anag Venkat · Thanks for scrolling all the way down.</span><a href="#home">Back to top ↑</a></div>
 </footer>
 
-<script src="script.js?v=23"></script>
+<script src="script.js?v=24"></script>
 </body>
 </html>
