@@ -347,3 +347,19 @@ body{font-family:var(--body);font-size:18px;line-height:1.6}
 .edu-seal{animation:none}
 .me img{transition:none}
 #projects{padding-top:clamp(72px,9vw,120px)}
+
+/* ---------- Skills tiles: icon, rule and a large faint icon ---------- */
+.tile{position:relative;overflow:hidden;min-height:210px;padding:26px 28px 32px}
+.tile-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;margin-bottom:16px;border-bottom:1.5px solid currentColor}
+.tile-head h3{margin:0}
+.tile-head svg{width:30px;height:30px;stroke-width:1.8;flex:none}
+.t-lang .tile-head svg,.t-net .tile-head svg{color:var(--lime)}
+.t-lang .tile-head,.t-net .tile-head{border-color:rgba(201,242,123,.45)}
+.t-db .tile-head{border-color:rgba(255,255,255,.55)}
+.t-tools .tile-head svg,.t-it .tile-head svg{color:var(--coral)}
+.tile .ghost{position:absolute;right:-30px;bottom:-34px;width:136px;height:136px;stroke-width:1.2;opacity:.11;pointer-events:none}
+.t-tools .ghost,.t-it .ghost{color:var(--forest);opacity:.09}
+.tile .chips{position:relative}
+.tile:hover,.tile.reveal.in:hover{transform:none;box-shadow:none}
+.t-tools:hover,.t-it:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media(max-width:640px){.tile{min-height:0}}
