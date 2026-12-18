@@ -407,3 +407,18 @@ body{font-family:var(--body);font-size:18px;line-height:1.6}
 .stone .desc{color:#dde1ea}
 .stone .tags li{color:var(--lime)}
 .stone .a1{background:#1f2636}
+/* rich blues */
+.mist{background:url(images/grain.svg),url(images/topo-light.svg) right -200px top -140px/950px no-repeat,radial-gradient(circle at 70% 40%,rgba(124,196,255,.25),transparent 45%),#1f3f78}
+.sage{background:url(images/grain.svg),url(images/topo-light.svg) left -420px bottom -380px/1000px no-repeat,radial-gradient(ellipse at 88% 45%,rgba(94,234,212,.22),transparent 45%),#155e75}
+.stone{background:url(images/grain.svg),url(images/topo-light.svg) left -320px top 35%/1100px no-repeat,radial-gradient(circle at 80% 20%,rgba(167,139,250,.22),transparent 40%),#2b2f6b}
+.sage .t-lang,.sage .t-net{background:#0f2a3a}
+.edu2{background:#0f1f3d}
+/* lighter, bluer hero, experience and contact */
+.hero{background:radial-gradient(circle at 85% 20%,rgba(124,196,255,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(59,130,246,.25),transparent 40%),#22427d}
+.ink{background:url(images/grain.svg),url(images/topo-light.svg) right -260px center/950px no-repeat,radial-gradient(circle at 90% 50%,rgba(124,196,255,.2),transparent 45%),#1f3a6e}
+.contact{background:url(images/grain.svg),radial-gradient(circle at 85% 30%,rgba(124,196,255,.3),transparent 42%),url(images/topo-light.svg) left -300px bottom -300px/900px no-repeat,#22427d}
+.ink .win{background:rgba(255,255,255,.08)}
+/* keep Skills and Projects in the same blue family */
+.sage{background:url(images/grain.svg),url(images/topo-light.svg) left -420px bottom -380px/1000px no-repeat,radial-gradient(ellipse at 88% 45%,rgba(124,196,255,.22),transparent 45%),#264d8c}
+.stone{background:url(images/grain.svg),url(images/topo-light.svg) left -320px top 35%/1100px no-repeat,radial-gradient(circle at 80% 20%,rgba(124,196,255,.18),transparent 40%),#1f3f78}
+.sage .t-lang,.sage .t-net{background:#14284d}
