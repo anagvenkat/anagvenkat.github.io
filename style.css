@@ -367,4 +367,5 @@ body{font-family:var(--body);font-size:18px;line-height:1.6}
 .tile,.t-tools,.t-it,.t-tools:hover,.t-it:hover{box-shadow:0 14px 32px rgba(12,38,25,.16),0 3px 8px rgba(12,38,25,.08)}
 
 /* ---------- AV badge: lime letters with coral offset shadow ---------- */
-.mono{font-family:Outfit,var(--display);font-weight:800;font-size:17px;letter-spacing:-.04em;color:var(--lime);text-shadow:2px 2px 0 var(--coral)}
+.mono{position:relative;font-family:Outfit,var(--display);font-weight:800;font-size:16px;letter-spacing:-.03em;color:var(--lime);text-shadow:none}
+.mono::before{content:"";position:absolute;inset:3px;border:1px solid rgba(201,242,123,.6);border-radius:3px}
