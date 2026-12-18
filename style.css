@@ -368,3 +368,8 @@ body{font-family:var(--body);font-size:18px;line-height:1.6}
 
 /* ---------- AV badge: lime letters with coral offset shadow ---------- */
 .mono{font-family:Outfit,var(--display);font-weight:800;font-size:16px;letter-spacing:-.03em;color:#fff;text-shadow:none}
+
+/* ---------- About photo: clean, formal framing ---------- */
+.me img,.me:hover img{transform:none;border:0;border-radius:6px;box-shadow:0 12px 30px rgba(12,38,25,.22)}
+.me .tape,.me figcaption{display:none}
+.me img,.me:hover img{border:4px solid #fff}
