@@ -338,7 +338,7 @@ body{font-family:var(--body);font-size:18px;line-height:1.6}
 
 /* ---------- Plainer pass: less template, more person ---------- */
 .avail b{color:var(--lime);font-weight:700;margin-right:.4em}
-.tagline{max-width:38ch}
+.tagline{max-width:30ch}
 .reveal{opacity:1;transform:none;transition:none}
 /* uneven rhythm instead of identical section padding */
 #about{padding:clamp(64px,8vw,100px) 0 clamp(56px,7vw,88px)}
