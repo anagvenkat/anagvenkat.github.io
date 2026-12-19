@@ -581,3 +581,5 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
   .card > *:not(.thumb) { margin-left: 0; margin-right: 0; }
   .card .points { margin-left: 20px; }
 }
+
+.thumb, .thumb.shot { border: 4px solid var(--dark); }
