@@ -589,3 +589,7 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 #projects > .wrap { position: relative; z-index: 2; }
 .hero-in, #skills > .wrap, #contact > .wrap { position: relative; z-index: 2; }
 .hero .bg3d { z-index: 1; }
+
+/* Skills + Projects share one continuous 3D background */
+.sp-wrap { position: relative; background: #fff; overflow-x: clip; }
+.sp-wrap > #skills, .sp-wrap > #projects { background: transparent; }
