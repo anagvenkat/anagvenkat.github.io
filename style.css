@@ -602,4 +602,4 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 #contact .stripes.bottom i:nth-child(1) { background: var(--dark); }
 
 /* Edge lines a shade darker than the mint accent */
-.stripes.top i:nth-child(2), .stripes.bottom i:nth-child(2), .hero-panel::after { background: #1fae9f; }
+.stripes.top i:nth-child(2), .stripes.bottom i:nth-child(2), .hero-panel::after { background: #0d7a70; }
