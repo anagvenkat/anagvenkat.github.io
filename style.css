@@ -545,3 +545,28 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
   .stripes.top i:nth-child(2) { top: 40px; height: 11px; }
   .stripes.bottom i:nth-child(2) { bottom: 20px; height: 11px; }
 }
+
+/* Hero: no top stripes; soft tint and an angled blue panel on the right */
+.hero { background: linear-gradient(180deg, #ffffff 0%, #f1f6fd 100%); }
+.hero-panel {
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 38%;
+  background:
+    radial-gradient(rgba(255,255,255,.16) 1.5px, transparent 1.6px) 0 0 / 22px 22px,
+    linear-gradient(160deg, var(--lighter) 0%, var(--mid) 55%, var(--nav) 100%);
+  clip-path: polygon(34% 0, 100% 0, 100% 100%, 0 100%);
+  z-index: 0;
+}
+.hero-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--lightest);
+  clip-path: polygon(34% 0, 36.5% 0, 2.5% 100%, 0 100%);
+}
+.hero .stripes.bottom { z-index: 1; }
+@media (max-width: 1000px) { .hero-panel { width: 26%; } }
+@media (max-width: 768px) { .hero-panel { width: 22%; opacity: .9; } }
+@media (max-width: 1250px) { .hero-panel { width: 28%; } }
+@media (max-width: 1000px) { .hero-panel { display: none; } }
