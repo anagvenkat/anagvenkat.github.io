@@ -536,3 +536,12 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
   .stripes.bottom i:nth-child(2) { bottom: 18px; height: 18px; }
   .stripes.bottom i:nth-child(3) { bottom: 35px; height: 13px; }
 }
+
+/* One clean accent line along each section edge */
+.stripes i:nth-child(3) { display: none; }
+.stripes.top i:nth-child(2) { top: 50px; height: 16px; width: calc(100% + 80px); clip-path: none; background: var(--lightest); }
+.stripes.bottom i:nth-child(2) { bottom: 50px; height: 16px; width: calc(100% + 80px); clip-path: none; background: var(--lightest); }
+@media (max-width: 768px) {
+  .stripes.top i:nth-child(2) { top: 40px; height: 11px; }
+  .stripes.bottom i:nth-child(2) { bottom: 20px; height: 11px; }
+}
