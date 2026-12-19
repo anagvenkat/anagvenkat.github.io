@@ -570,3 +570,14 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 @media (max-width: 768px) { .hero-panel { width: 22%; opacity: .9; } }
 @media (max-width: 1250px) { .hero-panel { width: 28%; } }
 @media (max-width: 1000px) { .hero-panel { display: none; } }
+
+/* Project cards: plain cards with a solid blue border around each image */
+.card { background: none; border-radius: 0; overflow: visible; padding-bottom: 0; }
+.card > *:not(.thumb) { margin-left: 0; margin-right: 0; }
+.card .points { margin-left: 20px; }
+.thumb, .thumb.shot { border: 2px solid var(--nav); border-radius: 0; margin-bottom: 18px; }
+.cards { gap: 56px 48px; }
+@media (max-width: 768px) {
+  .card > *:not(.thumb) { margin-left: 0; margin-right: 0; }
+  .card .points { margin-left: 20px; }
+}
