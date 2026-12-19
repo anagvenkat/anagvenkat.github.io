@@ -4,14 +4,14 @@
    condensed display headings and a fixed icon sidebar.
    ========================================================= */
 :root {
-  --dark: #22446a;
-  --nav: #316c9a;
-  --mid: #6198d0;
-  --lighter: #79b3e9;
-  --lightest: #a1ddf7;
+  --dark: #142d57;
+  --nav: #1f3f78;
+  --mid: #264d8c;
+  --lighter: #3b82f6;
+  --lightest: #7cc4ff;
   --ink: #111;
   --muted: #4a4f57;
-  --tilt: -1.6deg;
+  --tilt: 1.4deg;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -29,9 +29,10 @@ a { color: inherit; }
 ul { list-style: none; }
 
 h1, h2, h3, h4, .btn {
-  font-family: "Bebas Neue", Impact, sans-serif;
-  font-weight: 400;
-  line-height: 1;
+  font-family: "Oswald", Impact, sans-serif;
+  font-weight: 600;
+  line-height: 1.05;
+  text-transform: uppercase;
   letter-spacing: .01em;
 }
 h2 { font-size: clamp(3rem, 5vw, 5.4rem); }
@@ -125,7 +126,7 @@ section { position: relative; overflow-x: clip; }
   transform: translate(-6px, -50%);
   background: var(--dark);
   color: #fff;
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Oswald", sans-serif;
   font-size: 1.25rem;
   letter-spacing: .03em;
   padding: 6px 12px 4px;
@@ -178,7 +179,7 @@ section { position: relative; overflow-x: clip; }
   color: #000;
 }
 .tagline {
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Oswald", sans-serif;
   font-size: clamp(1.6rem, 2.6vw, 2.6rem);
   line-height: 1.08;
   max-width: 920px;
@@ -388,3 +389,120 @@ footer a:hover { opacity: 1; text-decoration: underline; }
   .contact-links { flex-direction: column; gap: 30px; }
   .contact-links svg { width: 70px; height: 70px; }
 }
+
+/* =========================================================
+   Own take on the format: two stripes sloping the other way,
+   left-aligned hero, short accent underlines, soft cards
+   ========================================================= */
+.stripes.top i:nth-child(1) { top: -80px; height: 130px; width: 104%; }
+.stripes.top i:nth-child(2) { top: 44px; height: 30px; width: 78%; background: var(--lightest); }
+.stripes.bottom i:nth-child(1) { bottom: -60px; height: 110px; width: 104%; }
+.stripes.bottom i:nth-child(2) { bottom: 44px; height: 30px; width: 80%; background: var(--lightest); }
+#contact .stripes.bottom i:nth-child(1) { background: var(--dark); }
+footer { background: var(--dark); }
+
+/* Headings: short thick accent bar instead of a long line */
+.rule, .rule.center {
+  border-bottom: 0;
+  padding: 0 0 18px;
+  position: relative;
+}
+.rule::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 72px;
+  height: 5px;
+  background: var(--lighter);
+}
+.blue .rule::after { background: var(--lightest); }
+.rule.center::after { left: 50%; transform: translateX(-50%); }
+h2 { font-size: clamp(2.6rem, 4.2vw, 4.2rem); }
+h3 { font-size: clamp(1.4rem, 1.8vw, 1.8rem); }
+h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
+
+/* Sidebar: icon with a small label, rounded edge, no block shadow */
+.side {
+  box-shadow: 0 10px 30px rgba(15, 30, 60, .25);
+  border-radius: 0 10px 10px 0;
+  padding: 8px 0;
+  background: var(--nav);
+}
+.side a { width: 70px; height: 62px; gap: 2px; align-content: center; }
+.side svg { width: 22px; height: 22px; }
+.side a:hover, .side a.on { background: var(--mid); box-shadow: inset 3px 0 0 var(--lightest); }
+.side span {
+  position: static;
+  opacity: .85;
+  transform: none;
+  background: none;
+  padding: 0;
+  font-family: "Figtree", sans-serif;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.side a:hover span, .side a:focus-visible span { transform: none; opacity: 1; }
+
+/* Hero: left-aligned, name in two weights */
+.hero { place-items: center start; }
+.hero-in { text-align: left; margin-left: max(150px, calc((100% - 1120px) / 2)); width: min(1000px, calc(100% - 220px)); }
+.hero h1 { font-family: "Oswald", sans-serif; font-weight: 700; font-size: clamp(4.4rem, 10vw, 10rem); line-height: .95; color: var(--nav); }
+.hero h1 { letter-spacing: -.005em; }
+.tagline { font-family: "Figtree", sans-serif; text-transform: none; font-size: clamp(1.15rem, 1.6vw, 1.45rem); line-height: 1.45; max-width: 640px; margin: 22px 0 0; color: #333; }
+.btn { font-size: 1.15rem; padding: 14px 26px; border-radius: 6px; margin-top: 34px; background: var(--lighter); }
+.btn:hover { background: var(--nav); }
+.btn svg { margin-top: 0; width: 18px; height: 18px; }
+.hero-actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.hero-social { position: static; gap: 10px; margin-top: 34px; }
+.hero-social a { border-radius: 6px; border: 0; width: 48px; height: 48px; background: #eef3fb; color: var(--nav); }
+.hero-social a:hover { background: var(--nav); color: #fff; }
+
+/* About photo */
+.me img { border-radius: 8px; box-shadow: 0 18px 40px rgba(5, 15, 40, .35); }
+
+/* Skills: soft tinted cards with an accent edge */
+.skill { border: 0; border-left: 4px solid var(--lighter); background: #f2f6fc; border-radius: 0 8px 8px 0; }
+.skill h3 { color: var(--nav); }
+
+/* Projects: image on top of a soft card */
+.cards { gap: 40px 36px; }
+.card { background: #f2f6fc; border-radius: 10px; overflow: hidden; padding-bottom: 24px; }
+.card > *:not(.thumb) { margin-left: 26px; margin-right: 26px; }
+.card .points { margin-left: 46px; }
+.thumb { border: 0; border-radius: 0; margin-bottom: 22px; }
+.card h3 { color: var(--nav); }
+.tagline-sm { color: var(--lighter); font-weight: 600; font-size: 14px; }
+
+/* Experience: accent edge instead of a white frame */
+.job { border: 0; border-left: 5px solid var(--lightest); border-radius: 0 10px 10px 0; background: var(--dark); padding: 22px; }
+.job img { border: 0; border-radius: 8px; }
+.meta { color: var(--lightest); }
+.meta span { color: #fff; }
+
+/* Contact: icons in rounded squares */
+.contact-links svg { width: 40px; height: 40px; fill: #fff; }
+.contact-links a > svg { box-sizing: content-box; padding: 26px; background: var(--nav); border-radius: 12px; }
+.contact-links a:hover svg { fill: #fff; background: var(--lighter); }
+
+@media (max-width: 768px) {
+  .stripes.top i:nth-child(1) { top: -50px; height: 90px; }
+  .stripes.top i:nth-child(2) { top: 34px; height: 22px; }
+  .stripes.bottom i:nth-child(1) { height: 80px; }
+  .stripes.bottom i:nth-child(2) { bottom: 26px; height: 22px; }
+  .side a { width: 46px; height: 48px; }
+  .side span { display: none; }
+  .hero-in { margin: 0 20px 0 66px; width: auto; }
+  .hero h1 { font-size: 4rem; }
+  .hero-social { margin: 24px 0 0; justify-content: flex-start; }
+  .card > *:not(.thumb) { margin-left: 18px; margin-right: 18px; }
+  .card .points { margin-left: 36px; }
+  .contact-links svg { width: 32px; height: 32px; padding: 20px; }
+}
+.thumb.shot { border-bottom: 1px solid #d5e0f0; }
+.side a { width: 78px; }
+.side span { font-size: 9.5px; }
+@media (max-width: 768px) { .side a { width: 46px; } }
+.stripes.top i:nth-child(1), .stripes.bottom i:nth-child(1) { width: calc(100% + 80px); }
