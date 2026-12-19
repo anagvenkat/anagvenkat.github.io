@@ -4,11 +4,11 @@
    condensed display headings and a fixed icon sidebar.
    ========================================================= */
 :root {
-  --dark: #0a343d;
-  --nav: #0f4c5c;
-  --mid: #135b69;
-  --lighter: #0d8080;
-  --lightest: #6ee7d4;
+  --dark: #062a30;
+  --nav: #0a3c46;
+  --mid: #0c4652;
+  --lighter: #0d9488;
+  --lightest: #5eead4;
   --ink: #111;
   --muted: #4a4f57;
   --tilt: 1.4deg;
@@ -593,3 +593,10 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 /* Skills + Projects share one continuous 3D background */
 .sp-wrap { position: relative; background: #fff; overflow-x: clip; }
 .sp-wrap > #skills, .sp-wrap > #projects { background: transparent; }
+
+/* Darker, more modern teal: subtle depth gradient on dark sections */
+.blue { background: linear-gradient(180deg, #0e5260 0%, #0b4450 45%, #08343d 100%); }
+.job { background: rgba(4, 30, 35, .72); box-shadow: 0 14px 34px rgba(2, 20, 24, .35); }
+.stripes.top i:nth-child(1) { background: #08343d; }
+.stripes.bottom i:nth-child(1) { background: #0e5260; }
+#contact .stripes.bottom i:nth-child(1) { background: var(--dark); }
