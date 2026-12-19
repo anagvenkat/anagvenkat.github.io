@@ -10,3 +10,87 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section').forEach(s => obs.observe(s));
 }
+
+// Projects background: slowly rotating 3D wireframe shapes on a canvas
+{
+  const canvas = document.querySelector('#projects .bg3d');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const cube = { v: [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
+      e: [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]] };
+    const octa = { v: [[1.3,0,0],[-1.3,0,0],[0,1.3,0],[0,-1.3,0],[0,0,1.3],[0,0,-1.3]],
+      e: [[0,2],[0,3],[0,4],[0,5],[1,2],[1,3],[1,4],[1,5],[2,4],[4,3],[3,5],[5,2]] };
+    const t = 0.618;
+    const ico = { v: [[-1,t,0],[1,t,0],[-1,-t,0],[1,-t,0],[0,-1,t],[0,1,t],[0,-1,-t],[0,1,-t],[t,0,-1],[t,0,1],[-t,0,-1],[-t,0,1]], e: [] };
+    ico.v.forEach((a, i) => ico.v.forEach((b, j) => {
+      if (j > i && Math.hypot(a[0]-b[0], a[1]-b[1], a[2]-b[2]) < 1.3) ico.e.push([i, j]);
+    }));
+    const kinds = [cube, octa, ico];
+    let shapes = [], W = 0, H = 0, dpr = 1;
+
+    const build = () => {
+      dpr = Math.min(devicePixelRatio || 1, 2);
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      const n = Math.max(6, Math.round(W * H / 160000));
+      let seed = 7;
+      const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      shapes = Array.from({ length: n }, (_, i) => ({
+        k: kinds[i % 3],
+        side: i % 3 !== 2,
+        x: 0, y: (i + rnd()) / n * H,
+        s: 26 + rnd() * 46,
+        a: rnd() * 6, b: rnd() * 6,
+        va: (rnd() - .5) * .006, vb: (rnd() - .5) * .006 + .002,
+        drift: (rnd() - .5) * .12,
+        hue: rnd() < .5 ? '59,130,246' : '31,63,120',
+        alpha: .14 + rnd() * .12,
+        r: rnd()
+      }));
+      // Most shapes sit in the side margins; the rest float behind the cards, fainter
+      const gutter = Math.max(60, (W - Math.min(1120, W - 200)) / 2);
+      shapes.forEach((sh, i) => {
+        if (sh.side && W > 900) sh.x = (i % 2 ? W - gutter / 2 : gutter / 2) + (sh.r - .5) * gutter * .5;
+        else { sh.x = sh.r * W; sh.alpha *= .45; }
+      });
+    };
+
+    const draw = () => {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      ctx.lineWidth = 1.4;
+      for (const sh of shapes) {
+        const ca = Math.cos(sh.a), sa = Math.sin(sh.a), cb = Math.cos(sh.b), sb = Math.sin(sh.b);
+        const pts = sh.k.v.map(([x, y, z]) => {
+          let x1 = x * ca - z * sa, z1 = x * sa + z * ca;
+          let y1 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+          const f = 4 / (4 + z2);
+          return [sh.x + x1 * sh.s * f, sh.y + y1 * sh.s * f];
+        });
+        ctx.strokeStyle = `rgba(${sh.hue},${sh.alpha})`;
+        ctx.beginPath();
+        for (const [i, j] of sh.k.e) { ctx.moveTo(pts[i][0], pts[i][1]); ctx.lineTo(pts[j][0], pts[j][1]); }
+        ctx.stroke();
+      }
+    };
+
+    let on = false, raf = 0;
+    const tick = () => {
+      for (const sh of shapes) {
+        sh.a += sh.va; sh.b += sh.vb;
+        sh.y += sh.drift;
+        if (sh.y < -80) sh.y = H + 80; if (sh.y > H + 80) sh.y = -80;
+      }
+      draw();
+      if (on) raf = requestAnimationFrame(tick);
+    };
+    build(); draw();
+    new ResizeObserver(() => { build(); draw(); }).observe(canvas);
+    if (!still) new IntersectionObserver(([e]) => {
+      on = e.isIntersecting;
+      cancelAnimationFrame(raf);
+      if (on) raf = requestAnimationFrame(tick);
+    }).observe(canvas);
+  }
+}
