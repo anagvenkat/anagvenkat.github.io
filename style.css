@@ -507,17 +507,19 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 @media (max-width: 768px) { .side a { width: 46px; } }
 .stripes.top i:nth-child(1), .stripes.bottom i:nth-child(1) { width: calc(100% + 80px); }
 
-/* Cleaner section transitions: a thin full-width accent line that
-   runs parallel to the edge and fades out, instead of a blunt bar */
-.stripes.top i:nth-child(2) {
-  top: 62px; height: 8px; width: calc(100% + 80px);
-  background: linear-gradient(90deg, var(--lightest) 0%, var(--lightest) 35%, rgba(124, 196, 255, 0) 92%);
-}
-.stripes.bottom i:nth-child(2) {
-  bottom: 62px; height: 8px; width: calc(100% + 80px);
-  background: linear-gradient(270deg, var(--lightest) 0%, var(--lightest) 35%, rgba(124, 196, 255, 0) 92%);
-}
+/* Stepped, layered stripes at each section edge */
+:root { --tilt: 1.8deg; }
+.stripes.top i:nth-child(1) { top: -80px; height: 130px; width: calc(100% + 80px); background: var(--mid); }
+.stripes.top i:nth-child(2) { top: 46px; height: 40px; width: 88%; background: var(--lighter); }
+.stripes.top i:nth-child(3) { top: 82px; height: 34px; width: 70%; background: var(--lightest); }
+.stripes.bottom i:nth-child(1) { bottom: -60px; height: 110px; width: calc(100% + 80px); }
+.stripes.bottom i:nth-child(2) { bottom: 46px; height: 40px; width: 90%; background: var(--lighter); }
+.stripes.bottom i:nth-child(3) { bottom: 82px; height: 34px; width: 72%; background: var(--lightest); }
 @media (max-width: 768px) {
-  .stripes.top i:nth-child(2) { top: 50px; height: 6px; }
-  .stripes.bottom i:nth-child(2) { bottom: 30px; height: 6px; }
+  .stripes.top i:nth-child(1) { top: -50px; height: 90px; }
+  .stripes.top i:nth-child(2) { top: 36px; height: 26px; }
+  .stripes.top i:nth-child(3) { top: 60px; height: 22px; }
+  .stripes.bottom i:nth-child(1) { height: 80px; }
+  .stripes.bottom i:nth-child(2) { bottom: 16px; height: 26px; }
+  .stripes.bottom i:nth-child(3) { bottom: 40px; height: 22px; }
 }
