@@ -13,8 +13,8 @@
 
 // Projects background: slowly rotating 3D wireframe shapes on a canvas
 {
-  const canvas = document.querySelector('#projects .bg3d');
-  if (canvas) {
+  document.querySelectorAll('.bg3d').forEach(canvas => {
+    const mode = canvas.dataset.mode || 'sides';
     const ctx = canvas.getContext('2d');
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const cube = { v: [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
@@ -51,7 +51,11 @@
       // Most shapes sit in the side margins; the rest float behind the cards, fainter
       const gutter = Math.max(60, (W - Math.min(1120, W - 200)) / 2);
       shapes.forEach((sh, i) => {
-        if (sh.side && W > 900) sh.x = (i % 2 ? W - gutter / 2 : gutter / 2) + (sh.r - .5) * gutter * .5;
+        if (mode === 'right' && W > 1000) {
+          sh.x = W * (.6 + sh.r * .38);
+          sh.hue = i % 2 ? '255,255,255' : '124,196,255';
+          sh.alpha = .28 + sh.r * .22;
+        } else if (sh.side && W > 900) sh.x = (i % 2 ? W - gutter / 2 : gutter / 2) + (sh.r - .5) * gutter * .5;
         else { sh.x = sh.r * W; sh.alpha *= .45; }
       });
     };
@@ -92,5 +96,5 @@
       cancelAnimationFrame(raf);
       if (on) raf = requestAnimationFrame(tick);
     }).observe(canvas);
-  }
+  });
 }
