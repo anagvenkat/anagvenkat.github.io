@@ -52,9 +52,9 @@
       const gutter = Math.max(60, (W - Math.min(1120, W - 200)) / 2);
       shapes.forEach((sh, i) => {
         if (mode === 'right' && W > 1000) {
-          sh.x = W * (.6 + sh.r * .38);
-          sh.hue = i % 2 ? '255,255,255' : '124,196,255';
-          sh.alpha = .28 + sh.r * .22;
+          // Keep shapes on the white side, left of the blue panel
+          sh.x = W * (.06 + sh.r * .52);
+          sh.alpha *= .8;
         } else if (sh.side && W > 900) sh.x = (i % 2 ? W - gutter / 2 : gutter / 2) + (sh.r - .5) * gutter * .5;
         else { sh.x = sh.r * W; sh.alpha *= .45; }
       });
