@@ -583,3 +583,7 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 }
 
 .thumb, .thumb.shot { border: 4px solid var(--dark); }
+
+/* Projects: faint rotating 3D wireframe shapes behind the cards */
+.bg3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+#projects > .wrap { position: relative; z-index: 2; }
