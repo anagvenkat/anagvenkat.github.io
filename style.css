@@ -4,11 +4,11 @@
    condensed display headings and a fixed icon sidebar.
    ========================================================= */
 :root {
-  --dark: #142d57;
-  --nav: #1f3f78;
-  --mid: #264d8c;
-  --lighter: #3b82f6;
-  --lightest: #7cc4ff;
+  --dark: #0a343d;
+  --nav: #0f4c5c;
+  --mid: #135b69;
+  --lighter: #0d8080;
+  --lightest: #6ee7d4;
   --ink: #111;
   --muted: #4a4f57;
   --tilt: 1.4deg;
@@ -424,7 +424,7 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 
 /* Sidebar: icon with a small label, rounded edge, no block shadow */
 .side {
-  box-shadow: 0 10px 30px rgba(15, 30, 60, .25);
+  box-shadow: 0 10px 30px rgba(5, 35, 40, .25);
   border-radius: 0 10px 10px 0;
   padding: 8px 0;
   background: var(--nav);
@@ -457,19 +457,19 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 .btn svg { margin-top: 0; width: 18px; height: 18px; }
 .hero-actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
 .hero-social { position: static; gap: 10px; margin-top: 34px; }
-.hero-social a { border-radius: 6px; border: 0; width: 48px; height: 48px; background: #eef3fb; color: var(--nav); }
+.hero-social a { border-radius: 6px; border: 0; width: 48px; height: 48px; background: #e6f3f1; color: var(--nav); }
 .hero-social a:hover { background: var(--nav); color: #fff; }
 
 /* About photo */
-.me img { border-radius: 8px; box-shadow: 0 18px 40px rgba(5, 15, 40, .35); }
+.me img { border-radius: 8px; box-shadow: 0 18px 40px rgba(3, 25, 30, .35); }
 
 /* Skills: soft tinted cards with an accent edge */
-.skill { border: 0; border-left: 4px solid var(--lighter); background: #f2f6fc; border-radius: 0 8px 8px 0; }
+.skill { border: 0; border-left: 4px solid var(--lighter); background: #edf6f5; border-radius: 0 8px 8px 0; }
 .skill h3 { color: var(--nav); }
 
 /* Projects: image on top of a soft card */
 .cards { gap: 40px 36px; }
-.card { background: #f2f6fc; border-radius: 10px; overflow: hidden; padding-bottom: 24px; }
+.card { background: #edf6f5; border-radius: 10px; overflow: hidden; padding-bottom: 24px; }
 .card > *:not(.thumb) { margin-left: 26px; margin-right: 26px; }
 .card .points { margin-left: 46px; }
 .thumb { border: 0; border-radius: 0; margin-bottom: 22px; }
@@ -501,7 +501,7 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
   .card .points { margin-left: 36px; }
   .contact-links svg { width: 32px; height: 32px; padding: 20px; }
 }
-.thumb.shot { border-bottom: 1px solid #d5e0f0; }
+.thumb.shot { border-bottom: 1px solid #cde4e1; }
 .side a { width: 78px; }
 .side span { font-size: 9.5px; }
 @media (max-width: 768px) { .side a { width: 46px; } }
@@ -547,7 +547,7 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
 }
 
 /* Hero: no top stripes; soft tint and an angled blue panel on the right */
-.hero { background: linear-gradient(180deg, #ffffff 0%, #f1f6fd 100%); }
+.hero { background: linear-gradient(180deg, #ffffff 0%, #eef7f6 100%); }
 .hero-panel {
   position: absolute;
   top: 0; right: 0; bottom: 0;
