@@ -33,7 +33,7 @@
       dpr = Math.min(devicePixelRatio || 1, 2);
       W = canvas.clientWidth; H = canvas.clientHeight;
       canvas.width = W * dpr; canvas.height = H * dpr;
-      const n = Math.max(6, Math.round(W * H / 160000));
+      const n = Math.max(9, Math.round(W * H / 105000));
       let seed = 7;
       const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
       shapes = Array.from({ length: n }, (_, i) => ({
@@ -42,8 +42,8 @@
         x: 0, y: (i + rnd()) / n * H,
         s: 26 + rnd() * 46,
         a: rnd() * 6, b: rnd() * 6,
-        va: (rnd() - .5) * .006, vb: (rnd() - .5) * .006 + .002,
-        drift: (rnd() - .5) * .12,
+        va: (rnd() - .5) * .014, vb: (rnd() - .5) * .014 + .005,
+        drift: (rnd() < .5 ? -1 : 1) * (.18 + rnd() * .25),
         hue: rnd() < .5 ? '59,130,246' : '31,63,120',
         alpha: .14 + rnd() * .12,
         r: rnd()
