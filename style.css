@@ -613,3 +613,9 @@ h4 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
   .thumb, .job img { transition: none; }
   .card:hover .thumb, .job:hover img { transform: none; }
 }
+
+/* Projects: wider than the other sections so the pictures show larger */
+@media (min-width: 769px) {
+  #projects > .wrap { width: min(1260px, calc(100% - 176px)); }
+  .cards { gap: 56px 32px; }
+}
