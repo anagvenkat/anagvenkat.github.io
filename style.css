@@ -290,9 +290,6 @@ section { position: relative; overflow-x: clip; }
 .points { list-style: disc; padding-left: 20px; color: #333; font-size: 15.5px; }
 .points li { margin-bottom: 5px; }
 .points li::marker { color: var(--nav); }
-.card .card-links { margin: 14px 0 0; color: var(--muted); font-weight: 600; }
-.card-links a { color: var(--nav); text-underline-offset: 3px; }
-.card-links a:hover { color: var(--lighter); }
 
 /* ---------- Experience ---------- */
 .jobs { display: grid; gap: 34px; }
