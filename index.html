@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=80">
+<link rel="stylesheet" href="style.css?v=81">
 </head>
 <body>
 
@@ -117,6 +117,15 @@
     </article>
 
     <article class="card">
+      <div class="thumb shot"><img src="images/transit-tracker-delays.webp" width="1792" height="1008" loading="lazy" alt="Boston Transit Tracker showing how many MBTA trips are running late, with a dot chart of delays on each line"></div>
+      <h3>Boston Transit Tracker</h3>
+      <p class="tagline-sm">Python | FastAPI | MBTA API | Jinja | pytest | Vercel</p>
+      <p>A live website that shows how late Boston's trains, buses and ferries are running right now. Riders can see delays on every line at a glance, or search for a station, stop or bus route to see what's coming next.</p>
+      <ul class="points"><li>Works out each trip's delay by comparing the MBTA's live predictions with the schedule, and flags cancelled trips.</li><li>Charts the delays on every subway, commuter rail and ferry line, with separate pages for each bus route and stop.</li><li>Caches MBTA data for 30 seconds so visitors share requests, and keeps showing the last good data if the MBTA stops responding.</li><li>Tested with pytest against a stand-in for the MBTA API, so the tests run without a network connection.</li></ul>
+      <p class="card-links"><a href="https://boston-transit-tracker.vercel.app">Live site</a> | <a href="https://github.com/anagvenkat/Boston-Transit-Tracker">Code</a></p>
+    </article>
+
+    <article class="card">
       <div class="thumb illo a3"><svg viewBox="0 0 200 160"><rect x="52" y="22" width="96" height="116" rx="10"/><path d="M72 52h56M72 72h56M72 92h32"/><path d="M118 108l10 10 20-22"/></svg></div>
       <h3>NeighborHealth Prior Authorization Tool</h3>
       <p class="tagline-sm">Python | FastAPI | PostgreSQL | Streamlit | Testing</p>
@@ -133,27 +142,11 @@
     </article>
 
     <article class="card">
-      <div class="thumb illo a2"><svg viewBox="0 0 200 160"><path d="M20 70h30l12-30 18 62 18-48 12 16h70"/><rect x="40" y="116" width="32" height="18" rx="4"/><rect x="84" y="116" width="32" height="18" rx="4"/><rect x="128" y="116" width="32" height="18" rx="4"/></svg></div>
-      <h3>Automated Wireshark Capture</h3>
-      <p class="tagline-sm">Wireshark | Linux/Ubuntu | Scripting | Networking</p>
-      <p>A tool that records network traffic automatically. As soon as the computer starts, it begins capturing traffic on three network connections and saves the results into organized Excel files, so engineers have logs ready when troubleshooting medical devices.</p>
-      <ul class="points"><li>Starts Wireshark captures on three network interfaces automatically every time the Ubuntu machine boots.</li><li>Saves each interface's logs to Excel files in their own folders, so nobody has to start or sort captures by hand.</li><li>Used to track down connectivity and data-flow problems with networked medical devices during my MGH co-op.</li></ul>
-    </article>
-
-    <article class="card">
       <div class="thumb shot"><img src="images/iot-ids-alerts.webp?v=2" width="1800" height="775" loading="lazy" alt="Smart-Home IoT IDS running in a terminal and flagging a port scan, a SYN flood and a traffic spike on a test network"></div>
       <h3>Smart-Home IoT Intrusion Detection System</h3>
       <p class="tagline-sm">Python | Scapy | pytest | GitHub Actions</p>
       <p>A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
       <ul class="points"><li>Captures live IPv4 traffic with Scapy and checks it in rolling 10-second windows.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Logs every alert to CSV with time, source, destination, severity and description.</li><li>Backed by a pytest suite that runs on every push through GitHub Actions.</li></ul>
-    </article>
-
-    <article class="card">
-      <div class="thumb illo a6"><svg viewBox="0 0 200 160"><path d="M48 74q52-46 104 0M66 94q34-28 68 0M84 114q16-12 32 0"/><circle cx="100" cy="132" r="5"/><path d="M30 40c-10 0-10 8-10 18s-2 14-8 14c6 0 8 4 8 14s0 18 10 18M170 40c10 0 10 8 10 18s2 14 8 14c-6 0-8 4-8 14s0 18-10 18"/></svg></div>
-      <h3>Enterprise Wi-Fi API Upgrade</h3>
-      <p class="tagline-sm">APIs | Enterprise Wi-Fi | Testing | Troubleshooting | Documentation</p>
-      <p>Harvard University IT upgraded the API behind its enterprise Wi-Fi. Serving on the VIP/Yard Team during my co-op, I helped the upgrade succeed in a live production environment.</p>
-      <ul class="points"><li>Learned new API tools and helped with troubleshooting, testing and implementation alongside senior leaders.</li><li>Resolved technical issues that came up during the upgrade and worked with teammates to test API functionality.</li><li>Reproduced integration defects and walked engineers through the results.</li><li>Documented the implementation steps for the API integration and upgrade tasks.</li></ul>
     </article>
     </div>
   </div>
