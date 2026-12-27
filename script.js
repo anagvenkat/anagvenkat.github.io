@@ -11,10 +11,10 @@
   document.querySelectorAll('main section').forEach(s => obs.observe(s));
 }
 
-// Projects background: slowly rotating 3D wireframe shapes on a canvas
+// Slowly rotating 3D wireframe shapes, kept in the page margins outside the hero
 {
   document.querySelectorAll('.bg3d').forEach(canvas => {
-    const mode = canvas.dataset.mode || 'sides';
+    const hero = canvas.dataset.mode === 'right';
     const ctx = canvas.getContext('2d');
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const cube = { v: [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],
@@ -38,7 +38,6 @@
       const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
       shapes = Array.from({ length: n }, (_, i) => ({
         k: kinds[i % 3],
-        side: i % 3 !== 2,
         x: 0, y: (i + rnd()) / n * H,
         s: 26 + rnd() * 46,
         a: rnd() * 6, b: rnd() * 6,
@@ -48,15 +47,20 @@
         alpha: .14 + rnd() * .12,
         r: rnd()
       }));
-      // Most shapes sit in the side margins; the rest float behind the cards, fainter
-      const gutter = Math.max(60, (W - Math.min(1120, W - 200)) / 2);
+      if (hero) {
+        // Keep shapes on the white side, left of the panel; spread out and fainter on small screens
+        shapes.forEach(sh => {
+          sh.x = W > 1000 ? W * (.06 + sh.r * .52) : sh.r * W;
+          sh.alpha *= W > 1000 ? .8 : .45;
+        });
+        return;
+      }
+      // Margin beside the widest content (Projects); no shapes when it is too narrow
+      const gutter = (W - Math.min(1260, W - 176)) / 2;
+      if (W <= 1000) shapes = [];
       shapes.forEach((sh, i) => {
-        if (mode === 'right' && W > 1000) {
-          // Keep shapes on the white side, left of the blue panel
-          sh.x = W * (.06 + sh.r * .52);
-          sh.alpha *= .8;
-        } else if (sh.side && W > 900) sh.x = (i % 2 ? W - gutter / 2 : gutter / 2) + (sh.r - .5) * gutter * .5;
-        else { sh.x = sh.r * W; sh.alpha *= .45; }
+        sh.s = Math.min(sh.s, gutter * .36);
+        sh.x = i % 2 ? W - gutter / 2 : gutter / 2;
       });
     };
 

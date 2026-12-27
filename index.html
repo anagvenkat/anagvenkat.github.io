@@ -20,8 +20,8 @@
 <meta name="apple-mobile-web-app-title" content="Anag Venkat">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=84">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=85">
 </head>
 <body>
 
@@ -51,19 +51,19 @@
       </div>
     </div>
   </div>
-  <div class="stripes bottom" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stripes bottom" aria-hidden="true"><i></i><i></i></div>
 </section>
 
 <section id="about" class="blue">
   <div class="wrap about-grid">
     <div class="about-text">
-      <h2 class="rule">About</h2>
+      <h2>About</h2>
       <p>I'm a software engineer with a B.S. in Computer Science from Wentworth Institute of Technology (2026). I'm looking for full-time roles in software engineering, backend development, cybersecurity, cloud and DevOps, and I'm also open to IT and healthcare technology roles.</p>
       <p>My projects include ReconAI, an LLM-powered penetration testing assistant; a real-time intrusion detection system for smart-home networks built with Scapy and tested with pytest in CI; and a peer tutoring web app on Node.js, Express and MySQL. During my time at Massachusetts General Hospital and Harvard University IT, I wrote automation for network packet capture, analyzed traffic to debug medical device connectivity, and tested an enterprise Wi-Fi API upgrade.</p>
       <p>Python is my specialty, and I use it most for backend work with FastAPI, PostgreSQL and Docker. I'm also highly skilled in JavaScript, TypeScript, Java, C, C++ and SQL, and I build front ends with React.</p>
-      <h4 class="rule">Degree:</h4>
+      <h3>Degree</h3>
       <p class="degree">Bachelor of Science in Computer Science<br>Wentworth Institute of Technology, Sep 2022 – Aug 2026<br>Dean's List</p>
-      <p class="course"><b>Coursework:</b> Software Engineering | Web Development | IoT Security | Operating Systems | Databases | Algorithms</p>
+      <p class="course"><b>Coursework:</b> Software Engineering, Web Development, IoT Security, Operating Systems, Databases, Algorithms</p>
     </div>
     <figure class="me"><img src="images/anag-graduation.webp" width="800" height="1000" alt="Anag Venkat in graduation robes holding a Wentworth Institute of Technology diploma cover" loading="lazy"></figure>
   </div>
@@ -72,33 +72,33 @@
 <div class="sp-wrap">
 <canvas class="bg3d" aria-hidden="true"></canvas>
 <section id="skills" class="white">
-  <div class="stripes top" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stripes top" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap">
-    <h2 class="rule center">Skills</h2>
+    <h2>Skills</h2>
     <div class="skills">
       <div class="skill">
         <h3>Languages</h3>
-        <p>Python | JavaScript | TypeScript | SQL | HTML/CSS | Java | C | C++</p>
+        <p>Python, JavaScript, TypeScript, SQL, HTML/CSS, Java, C, C++</p>
       </div>
       <div class="skill">
         <h3>Frameworks</h3>
-        <p>FastAPI | Pydantic | React | Node.js | Express | Streamlit | SQLAlchemy | Alembic</p>
+        <p>FastAPI, Pydantic, React, Node.js, Express, Streamlit, SQLAlchemy, Alembic</p>
       </div>
       <div class="skill">
         <h3>Databases</h3>
-        <p>PostgreSQL | MySQL | MongoDB</p>
+        <p>PostgreSQL, MySQL, MongoDB</p>
       </div>
       <div class="skill">
         <h3>Tools and infrastructure</h3>
-        <p>Git | GitHub | Docker | Docker Compose | Linux/Ubuntu | Postman</p>
+        <p>Git, GitHub, Docker, Docker Compose, Linux/Ubuntu, Postman</p>
       </div>
       <div class="skill">
         <h3>Networking and security</h3>
-        <p>Wireshark | Nmap | Scapy | TCP/IP | MQTT</p>
+        <p>Wireshark, Nmap, Scapy, TCP/IP, MQTT</p>
       </div>
       <div class="skill">
         <h3>Enterprise IT</h3>
-        <p>ServiceNow | SCCM | Jamf | Windows | macOS | Tier 1/2 support | Medical device integration</p>
+        <p>ServiceNow, SCCM, Jamf, Windows, macOS, Tier 1/2 support, Medical device integration</p>
       </div>
     </div>
   </div>
@@ -106,12 +106,12 @@
 
 <section id="projects" class="white">
   <div class="wrap">
-    <h2 class="rule center">Projects</h2>
+    <h2>Projects</h2>
     <div class="cards">
     <article class="card">
       <div class="thumb shot"><img src="images/reconai-analysis.webp?v=2" width="1212" height="675" loading="lazy" alt="ReconAI showing an AI analysis of a completed scan: a plain-English summary and findings ranked by severity, starting with critical"></div>
       <h3>ReconAI</h3>
-      <p class="tagline-sm">React | TypeScript | FastAPI | PostgreSQL | Docker Compose | LLM APIs</p>
+      <p class="tagline-sm">React, TypeScript, FastAPI, PostgreSQL, Docker Compose, LLM APIs</p>
       <p>ReconAI helps security testers find weak spots in a network. It runs network scans, then uses an LLM (large language model) to turn the raw results into a report anyone can read: each finding gets a plain description, a risk level, recommended fixes and the attack chains an attacker could use.</p>
       <ul class="points"><li>Nmap results go to an LLM that writes up each finding with a description, risk level, fixes and possible attack chains.</li><li>Every CVE (known vulnerability ID) the LLM cites is checked against the National Vulnerability Database to catch made-up ones, and reports export to PDF.</li><li>Checks like subdomain discovery, SPF/DKIM/DMARC, SSH and SMB plug in as modules that all return the same JSON shape.</li><li>Comfortable across the stack, including the FastAPI backend, PostgreSQL storage and Docker Compose setup.</li></ul>
     </article>
@@ -119,7 +119,7 @@
     <article class="card">
       <div class="thumb shot"><img src="images/transit-tracker-delays.webp" width="1792" height="1008" loading="lazy" alt="Boston Transit Tracker showing how many MBTA trips are running late, with a dot chart of delays on each line"></div>
       <h3>Boston Transit Tracker</h3>
-      <p class="tagline-sm">Python | FastAPI | MBTA API | Jinja | pytest | Vercel</p>
+      <p class="tagline-sm">Python, FastAPI, MBTA API, Jinja, pytest, Vercel</p>
       <p>A live website that shows how late Boston's trains, buses and ferries are running right now. Riders can see delays on every line at a glance, or search for a station, stop or bus route to see what's coming next.</p>
       <ul class="points"><li>Works out each trip's delay by comparing the MBTA's live predictions with the schedule, and flags cancelled trips.</li><li>Charts the delays on every subway, commuter rail and ferry line, with separate pages for each bus route and stop.</li><li>Caches MBTA data for 30 seconds so visitors share requests, and keeps showing the last good data if the MBTA stops responding.</li><li>Tested with pytest against a stand-in for the MBTA API, so the tests run without a network connection.</li></ul>
     </article>
@@ -127,7 +127,7 @@
     <article class="card">
       <div class="thumb shot"><img src="images/recall-tracker-matches.webp?v=2" width="1800" height="1012" loading="lazy" alt="Medical Device Recall Tracker listing the FDA recalls that match a made-up hospital equipment list, with the most serious first and the reasons for each match"></div>
       <h3>Medical Device Recall Tracker</h3>
-      <p class="tagline-sm">Python | FastAPI | PostgreSQL | Docker | openFDA API | GitHub Actions</p>
+      <p class="tagline-sm">Python, FastAPI, PostgreSQL, Docker, openFDA API, GitHub Actions</p>
       <p>A tool that checks a hospital's equipment list against real FDA recalls. Staff upload a CSV or Excel file and see which devices may be affected, with the most dangerous recalls first. The screenshot uses a made-up equipment list.</p>
       <ul class="points"><li>Scores each device against recalls by manufacturer, model number and name, even when the hospital and the FDA describe it differently.</li><li>Shows the reasons behind every match, and keeps likely matches separate from possible ones.</li><li>Includes a daily job that downloads the latest recalls and writes an email alert when a device on the list is newly affected.</li><li>Tested with pytest against PostgreSQL on every push through GitHub Actions, which also starts the app in Docker.</li></ul>
     </article>
@@ -135,7 +135,7 @@
     <article class="card">
       <div class="thumb logo"><img src="images/neighborhealth-logo.svg" loading="lazy" alt="NeighborHealth logo"></div>
       <h3>NeighborHealth Prior Authorization Tool</h3>
-      <p class="tagline-sm">Python | FastAPI | PostgreSQL | Streamlit | Testing</p>
+      <p class="tagline-sm">Python, FastAPI, PostgreSQL, Streamlit, Testing</p>
       <p>A tool that checks whether a patient's treatment is likely to be approved by their insurance before it happens (prior authorization). It checks each case against insurance rules and shows where every case stands.</p>
       <ul class="points"><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks.</li><li>Built the Streamlit case-status screen that shows where each case stands.</li><li>Wrote dedicated tests for malformed and invalid inputs, and helped move data cleanly between the app and PostgreSQL.</li></ul>
     </article>
@@ -143,7 +143,7 @@
     <article class="card">
       <div class="thumb shot"><img src="images/peer-tutoring-tutors.webp" width="1800" height="1125" loading="lazy" alt="Peer Tutoring Platform tutor search page listing tutors with their subject, experience, availability and rating"></div>
       <h3>Peer Tutoring Platform</h3>
-      <p class="tagline-sm">JavaScript | Node.js | Express | MySQL | REST APIs</p>
+      <p class="tagline-sm">JavaScript, Node.js, Express, MySQL, REST APIs</p>
       <p>A website that connects students with peer tutors. Students search for tutors by subject, book sessions and rate their tutors, and both students and tutors get their own dashboard.</p>
       <ul class="points"><li>Co-built the app with one teammate: sign-up, subject search, session booking and tutor ratings.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built separate dashboards for students and tutors, fixed login errors, moved settings to environment variables and redesigned the scheduling cards.</li></ul>
     </article>
@@ -151,26 +151,26 @@
     <article class="card">
       <div class="thumb shot"><img src="images/iot-ids-alerts.webp?v=2" width="1800" height="775" loading="lazy" alt="Smart-Home IoT IDS running in a terminal and flagging a port scan, a SYN flood and a traffic spike on a test network"></div>
       <h3>Smart-Home IoT Intrusion Detection System</h3>
-      <p class="tagline-sm">Python | Scapy | pytest | GitHub Actions</p>
+      <p class="tagline-sm">Python, Scapy, pytest, GitHub Actions</p>
       <p>A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
       <ul class="points"><li>Captures live IPv4 traffic with Scapy and checks it in rolling 10-second windows.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Logs every alert to CSV with time, source, destination, severity and description.</li><li>Backed by a pytest suite that runs on every push through GitHub Actions.</li></ul>
     </article>
     </div>
   </div>
-  <div class="stripes bottom" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stripes bottom" aria-hidden="true"><i></i><i></i></div>
 </section>
 
 </div>
 
 <section id="experience" class="blue">
   <div class="wrap">
-    <h2 class="rule center">Experience</h2>
+    <h2>Experience</h2>
     <div class="jobs">
       <article class="job">
         <img src="images/harvard-it.webp" width="1400" height="932" loading="lazy" alt="Harvard University Information Technology sign outside its office building">
         <div class="job-body">
           <h3>Technical Support Engineer</h3>
-          <p class="meta">Harvard University IT · Co-op | <span>Aug 2025 – Dec 2025</span></p>
+          <p class="meta">Harvard University IT · Co-op<span>Aug 2025 – Dec 2025</span></p>
           <ul><li>Provided Tier 1 and 2 support for Harvard Yard faculty, administrators and VIP staff, resolving ServiceNow tickets for software, hardware, account access and connectivity, in person and remotely.</li><li>Tested an enterprise Wi-Fi API upgrade, reproduced integration defects and walked engineers through the results.</li><li>Imaged, deployed and retired Windows and Mac devices with SCCM and Jamf for secure, consistent setups.</li><li>Resolved computer issues, connected devices to the network and set up hardware for faculty and staff.</li></ul>
           <p class="note">Positive user feedback for thoughtful, prompt and excellent support</p>
         </div>
@@ -180,7 +180,7 @@
         <img src="images/mgh.webp" width="1264" height="1120" loading="lazy" alt="Looking up at the Massachusetts General Hospital entrance and towers against a blue sky">
         <div class="job-body">
           <h3>Clinical Systems Engineer</h3>
-          <p class="meta">Massachusetts General Hospital · Co-op | <span>Jan 2025 – Apr 2025</span></p>
+          <p class="meta">Massachusetts General Hospital · Co-op<span>Jan 2025 – Apr 2025</span></p>
           <ul><li>Supported Biomedical Technology Services with frontline troubleshooting for networked medical devices and Epic-connected clinical workflows.</li><li>Wrote a script that starts Wireshark captures on three network interfaces at boot and saves the logs to Excel, removing a manual step.</li><li>Analyzed packet captures and system logs to track down connectivity and data-flow problems.</li><li>Helped evaluate capital equipment, trained staff and supported regulatory compliance in high-acuity care areas.</li></ul>
           <p class="note">“Above Average” supervisor rating with multiple “Outstanding” marks</p>
         </div>
@@ -191,25 +191,25 @@
 
 <section id="contact" class="white">
   <canvas class="bg3d" aria-hidden="true"></canvas>
-  <div class="stripes top" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="wrap center">
-    <h2 class="rule center">Let's work together</h2>
+  <div class="stripes top" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap">
+    <h2>Let's work together</h2>
     <p class="lead">I'm looking for a full-time role in software engineering, IT, cybersecurity, cloud or DevOps. Here's how to get in touch with me or see my work in detail.</p>
     <div class="contact-links">
       <a href="mailto:anagvenkat33@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.6l-10 6.2L2 6.6V6a1 1 0 0 1 1-1z"/><path d="M2 8.9l10 6.2 10-6.2V18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg><span>Email</span><small>anagvenkat33@gmail.com</small></a>
-      <a href="https://www.linkedin.com/in/anagkishan-venkat/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg><span>LinkedIn</span></a>
-      <a href="https://github.com/anagvenkat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span>GitHub</span></a>
+      <a href="https://www.linkedin.com/in/anagkishan-venkat/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg><span>LinkedIn</span><small>linkedin.com/in/anagkishan-venkat</small></a>
+      <a href="https://github.com/anagvenkat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span>GitHub</span><small>github.com/anagvenkat</small></a>
     </div>
   </div>
-  <div class="stripes bottom" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stripes bottom" aria-hidden="true"><i></i><i></i></div>
 </section>
 </main>
 
 <footer>
   <p>© <span id="year"></span> Anag Venkat</p>
-  <a href="#home">Back to top ↑</a>
+  <a href="#home">Back to top</a>
 </footer>
 
-<script src="script.js?v=31"></script>
+<script src="script.js?v=32"></script>
 </body>
 </html>
