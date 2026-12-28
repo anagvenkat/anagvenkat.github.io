@@ -29,10 +29,30 @@
     const kinds = [cube, octa, ico];
     let shapes = [], W = 0, H = 0, dpr = 1;
 
+    // Boxes around the hero text; shapes fade out before they reach one
+    let boxes = [];
+    const measure = () => {
+      if (!hero) return;
+      const c = canvas.getBoundingClientRect();
+      boxes = [...document.querySelectorAll('.hero-in > *')].map(el => {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const b = range.getBoundingClientRect();
+        return { l: b.left - c.left, r: b.right - c.left, t: b.top - c.top, b: b.bottom - c.top };
+      });
+    };
+    const clearance = pts => {
+      const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+      const l = Math.min(...xs), r = Math.max(...xs), t = Math.min(...ys), b = Math.max(...ys);
+      const gap = Math.min(...boxes.map(q => Math.hypot(Math.max(q.l - r, l - q.r, 0), Math.max(q.t - b, t - q.b, 0))));
+      return Math.max(0, Math.min(1, (gap - 8) / 48));
+    };
+
     const build = () => {
       dpr = Math.min(devicePixelRatio || 1, 2);
       W = canvas.clientWidth; H = canvas.clientHeight;
       canvas.width = W * dpr; canvas.height = H * dpr;
+      measure();
       const n = Math.max(9, Math.round(W * H / 105000));
       let seed = 7;
       const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -76,7 +96,9 @@
           const f = 4 / (4 + z2);
           return [sh.x + x1 * sh.s * f, sh.y + y1 * sh.s * f];
         });
-        ctx.strokeStyle = `rgba(${sh.hue},${sh.alpha})`;
+        const alpha = hero ? sh.alpha * clearance(pts) : sh.alpha;
+        if (!alpha) continue;
+        ctx.strokeStyle = `rgba(${sh.hue},${alpha})`;
         ctx.beginPath();
         for (const [i, j] of sh.k.e) { ctx.moveTo(pts[i][0], pts[i][1]); ctx.lineTo(pts[j][0], pts[j][1]); }
         ctx.stroke();
@@ -94,6 +116,8 @@
       if (on) raf = requestAnimationFrame(tick);
     };
     build(); draw();
+    // Text sizes change once the web fonts arrive
+    if (hero) document.fonts.ready.then(() => { measure(); draw(); });
     new ResizeObserver(() => { build(); draw(); }).observe(canvas);
     if (!still) new IntersectionObserver(([e]) => {
       on = e.isIntersecting;
