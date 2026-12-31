@@ -59,7 +59,7 @@
     <div class="about-text">
       <h2>About</h2>
       <p>I'm a software engineer with a B.S. in Computer Science from Wentworth Institute of Technology (2026). I'm looking for full-time roles in software engineering, backend development, cybersecurity, cloud and DevOps, and I'm also open to IT and healthcare technology roles.</p>
-      <p>My projects include ReconAI, an LLM-powered penetration testing assistant; a real-time intrusion detection system for smart-home networks built with Scapy and tested with pytest in CI; and a peer tutoring web app on Node.js, Express and MySQL. During my time at Massachusetts General Hospital and Harvard University IT, I wrote automation for network packet capture, analyzed traffic to debug medical device connectivity, and tested an enterprise Wi-Fi API upgrade.</p>
+      <p>My projects include ReconAI, an LLM-powered penetration testing assistant; a real-time intrusion detection system for smart-home networks built with Scapy and tested with pytest in CI; and Outage Detective, a search tool that finds past outages with similar symptoms. During my time at Massachusetts General Hospital and Harvard University IT, I wrote automation for network packet capture, analyzed traffic to debug medical device connectivity, and tested an enterprise Wi-Fi API upgrade.</p>
       <p>Python is my specialty, and I use it most for backend work with FastAPI, PostgreSQL and Docker. I'm also highly skilled in JavaScript, TypeScript, Java, C, C++ and SQL, and I build front ends with React.</p>
       <h3>Degree</h3>
       <p class="degree">Bachelor of Science in Computer Science<br>Wentworth Institute of Technology, Sep 2022 – Aug 2026<br>Dean's List</p>
@@ -133,19 +133,19 @@
     </article>
 
     <article class="card">
+      <div class="thumb shot"><img src="images/outage-detective-search.webp" width="1800" height="1012" loading="lazy" alt="Outage Detective showing a search for servers crashing as clients reconnect, with overload as the most common cause and a similar Discord outage from 2017"></div>
+      <h3>Outage Detective</h3>
+      <p class="tagline-sm">Python, FastAPI, NumPy, ONNX Runtime, Docker, GitHub Actions</p>
+      <p>A search tool for engineers in the middle of an outage. They describe what they're seeing, and it finds similar incidents from 239 public outage reports, what caused them and what to check first.</p>
+      <ul class="points"><li>Combines keyword search (BM25) with embeddings, which match by meaning, and runs on an ordinary CPU.</li><li>Compared five search methods on 110 test queries. The one it uses ranks the right incident first 82% of the time.</li><li>Lists several possible causes instead of one answer, because different faults can look the same from the outside.</li><li>Tested with pytest, and GitHub Actions fails the build if search quality drops.</li></ul>
+    </article>
+
+    <article class="card">
       <div class="thumb logo"><img src="images/neighborhealth-logo.svg" loading="lazy" alt="NeighborHealth logo"></div>
       <h3>NeighborHealth Prior Authorization Tool</h3>
       <p class="tagline-sm">Python, FastAPI, PostgreSQL, Streamlit, Testing</p>
       <p>A tool that checks whether a patient's treatment is likely to be approved by their insurance before it happens (prior authorization). It checks each case against insurance rules and shows where every case stands.</p>
       <ul class="points"><li>Owned the insurance verification module, turning prior authorization rules into Python validation checks.</li><li>Built the Streamlit case-status screen that shows where each case stands.</li><li>Wrote dedicated tests for malformed and invalid inputs, and helped move data cleanly between the app and PostgreSQL.</li></ul>
-    </article>
-
-    <article class="card">
-      <div class="thumb shot"><img src="images/peer-tutoring-tutors.webp" width="1800" height="1125" loading="lazy" alt="Peer Tutoring Platform tutor search page listing tutors with their subject, experience, availability and rating"></div>
-      <h3>Peer Tutoring Platform</h3>
-      <p class="tagline-sm">JavaScript, Node.js, Express, MySQL, REST APIs</p>
-      <p>A website that connects students with peer tutors. Students search for tutors by subject, book sessions and rate their tutors, and both students and tutors get their own dashboard.</p>
-      <ul class="points"><li>Co-built the app with one teammate: sign-up, subject search, session booking and tutor ratings.</li><li>Wrote Express routes backed by MySQL and designed the schema linking student and tutor accounts.</li><li>Built separate dashboards for students and tutors, fixed login errors, moved settings to environment variables and redesigned the scheduling cards.</li></ul>
     </article>
 
     <article class="card">
