@@ -59,7 +59,7 @@
     <div class="about-text">
       <h2>About</h2>
       <p>I'm a software engineer with a B.S. in Computer Science from Wentworth Institute of Technology (2026). I'm looking for full-time roles in software engineering, backend development, cybersecurity, cloud and DevOps, and I'm also open to IT and healthcare technology roles.</p>
-      <p>My projects include ReconAI, an LLM-powered penetration testing assistant; a real-time intrusion detection system for smart-home networks built with Scapy and tested with pytest in CI; and Outage Detective, a search tool that finds past outages with similar symptoms. During my time at Massachusetts General Hospital and Harvard University IT, I wrote automation for network packet capture, analyzed traffic to debug medical device connectivity, and tested an enterprise Wi-Fi API upgrade.</p>
+      <p>My projects include ReconAI, an LLM-powered penetration testing assistant; Outage Detective, a search tool that finds past outages with similar symptoms; and a peer tutoring web app built with Node.js, Express and MySQL. During my time at Massachusetts General Hospital and Harvard University IT, I wrote automation for network packet capture, analyzed traffic to debug medical device connectivity, and tested an enterprise Wi-Fi API upgrade.</p>
       <p>Python is my specialty, and I use it most for backend work with FastAPI, PostgreSQL and Docker. I'm also highly skilled in JavaScript, TypeScript, Java, C, C++ and SQL, and I build front ends with React.</p>
       <h3>Degree</h3>
       <p class="degree">Bachelor of Science in Computer Science<br>Wentworth Institute of Technology, Sep 2022 – Aug 2026<br>Dean's List</p>
@@ -149,11 +149,11 @@
     </article>
 
     <article class="card">
-      <div class="thumb shot"><img src="images/iot-ids-alerts.webp?v=2" width="1800" height="775" loading="lazy" alt="Smart-Home IoT IDS running in a terminal and flagging a port scan, a SYN flood and a traffic spike on a test network"></div>
-      <h3>Smart-Home IoT Intrusion Detection System</h3>
-      <p class="tagline-sm">Python, Scapy, pytest, GitHub Actions</p>
-      <p>A security monitor for home networks full of smart devices. It watches network traffic in real time and raises an alert when it spots signs of an attack, such as port scans, SYN floods or sudden traffic spikes.</p>
-      <ul class="points"><li>Captures live IPv4 traffic with Scapy and checks it in rolling 10-second windows.</li><li>Flags port scans (high), SYN floods (critical) and traffic spikes (medium), with cooldowns to cut duplicate alerts.</li><li>Logs every alert to CSV with time, source, destination, severity and description.</li><li>Backed by a pytest suite that runs on every push through GitHub Actions.</li></ul>
+      <div class="thumb shot"><img src="images/peer-tutoring-tutors.webp?v=2" width="1800" height="1012" loading="lazy" alt="Peer Tutoring Platform showing tutors as colored paper flyers, each with a subject, weekly hours, a rating and tear-off tabs for the days they are free"></div>
+      <h3>Peer Tutoring Platform</h3>
+      <p class="tagline-sm">JavaScript, Node.js, Express, MySQL, Vercel, GitHub Actions</p>
+      <p>A website where students find a peer tutor, see which times are still open and book one. Tutors set their weekly hours and accept or decline requests. I built it with one teammate, and you can <a href="https://peer-tutoring-platform-webdevelopme.vercel.app">try the live demo</a>, where the people are made up.</p>
+      <ul class="points"><li>Prevents double booking with MySQL transactions. In a test, ten students request the same time at once and only one gets it.</li><li>Works out open times from each tutor's weekly hours, minus the sessions already booked.</li><li>Checks permissions on the server, so students and tutors can see and change only their own sessions.</li><li>Tested against a real MySQL database on every push through GitHub Actions.</li></ul>
     </article>
     </div>
   </div>
